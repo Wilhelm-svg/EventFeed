@@ -1,0 +1,44 @@
+[
+  {
+    "domain": "hermanuscountrymarket.co.za",
+    "tier": 1,
+    "kind": "official",
+    "note": "Hermanus Country Market organiser"
+  },
+  {
+    "domain": "hermanusfynarts.co.za",
+    "tier": 1,
+    "kind": "official",
+    "note": "Hermanus FynArts organiser"
+  },
+  {
+    "domain": "hermanus-tourism.co.za",
+    "tier": 2,
+    "kind": "tourism-body",
+    "note": "Hermanus tourism"
+  },
+  {
+    "domain": "capetownetc.com",
+    "tier": 3,
+    "kind": "listing",
+    "note": "News and listings"
+  },
+  {
+    "domain": "sa-venues.com",
+    "tier": 3,
+    "kind": "listing",
+    "note": "Listing site; hours seen out of date in 2026"
+  },
+  {
+    "domain": "whalehermanus.com",
+    "tier": 3,
+    "kind": "listing",
+    "note": "Local whale-watching operator, not the festival organiser"
+  },
+  {
+    "domain": "whalefestival.co.za",
+    "tier": 4,
+    "kind": "other",
+    "note": "Domain no longer belongs to the festival (checked 2026-11-22)"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "ok": true,
+  "result": {
+    "submissions": [
+      {
+        "submissionId": "sub_dd9e92477480",
+        "receivedAt": "2026-12-03T19:45:28.277Z",
+        "status": "processed",
+        "summary": "Updated evt_88f80e76734d (v1): 1 contradicting.",
+        "recordId": "evt_88f80e76734d"
+      },
+      {
+        "submissionId": "sub_8b47cc2c4810",
+        "receivedAt": "2026-12-03T19:44:57.850Z",
+        "status": "processed",
+        "summary": "Created evt_10091eabcc49 (v1): 5 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_10091eabcc49"
+      },
+      {
+        "submissionId": "sub_cc6caf9fa834",
+        "receivedAt": "2026-12-03T19:44:57.829Z",
+        "status": "processed",
+        "summary": "Created evt_88f80e76734d (v1): 5 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_88f80e76734d"
+      },
+      {
+        "submissionId": "sub_b7684a77607d",
+        "receivedAt": "2026-12-03T19:44:57.819Z",
+        "status": "processed",
+        "summary": "Created evt_b4d8d95350d8 (v1): 8 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_b4d8d95350d8"
+      },
+      {
+        "submissionId": "sub_5344766bff99",
+        "receivedAt": "2026-12-03T19:44:57.804Z",
+        "status": "processed",
+        "summary": "Created evt_463847337a63 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_463847337a63"
+      },
+      {
+        "submissionId": "sub_85aaa876741e",
+        "receivedAt": "2026-12-03T19:44:57.781Z",
+        "status": "processed",
+        "summary": "Created evt_976384d4e542 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_976384d4e542"
+      },
+      {
+        "submissionId": "sub_2b2f5ba6ae4f",
+        "receivedAt": "2026-12-03T19:44:57.769Z",
+        "status": "processed",
+        "summary": "Created evt_f745e29a2d25 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_f745e29a2d25"
+      }
+    ],
+    "myItemsUnderReview": [
+      {
+        "id": "rev_6c4fa67a4e2e",
+        "kind": "glossary",
+        "refId": "arts",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:45:54.222Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_ad8726e8e7ee",
+        "kind": "glossary",
+        "refId": "arts",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:45:54.207Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_7d84740eb5c9",
+        "kind": "glossary",
+        "refId": "arts",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:45:54.184Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_80c6752de26c",
+        "kind": "glossary",
+        "refId": "family-friendly",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:45:54.170Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_920354ffd8ab",
+        "kind": "claim",
+        "refId": "clm_27bff6f22fff",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:44:57.850Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_8ce96cb3a7a6",
+        "kind": "claim",
+        "refId": "clm_ab929caa2cac",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:44:57.829Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_a136b5261f2a",
+        "kind": "claim",
+        "refId": "clm_ade896f99351",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:44:57.819Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_a461e28be1ca",
+        "kind": "claim",
+        "refId": "clm_9fae5aba13e3",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:44:57.804Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_16f3a5defafd",
+        "kind": "claim",
+        "refId": "clm_ae6e66dacaf3",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:44:57.781Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_f7d3dd088de1",
+        "kind": "claim",
+        "refId": "clm_415b961e5b8d",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:44:57.769Z",
+        "decidedAt": null
+      }
+    ],
+    "reviewsWaitingForYou": 5
+  },
+  "summary": "7 recent submission(s), 10 of your item(s) waiting for review, 5 item(s) you could review.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "list_pending_reviews",
+      "why": "Review other agents' work",
+      "args": {
+        "agentId": "overberg-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "my_work"
+  }
+}

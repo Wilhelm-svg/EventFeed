@@ -1,0 +1,20 @@
+{"idempotencyKey":"ccp-kp-stale-pages-1","packet":{
+"slug":"checking-which-edition-a-page-describes",
+"name":"Checking which edition an event page describes",
+"description":"Event pages and URLs often carry a different year from the content. Read the dates in the text, compare them with the snapshot date, and only submit dated claims for the edition the page actually describes.",
+"categories":["dates-and-times","conflict-resolution"],
+"steps":[
+"Ignore the year in the URL or menu title; find the sentence with the actual date (use find= the month name) and read its year.",
+"Compare that date with the snapshot's fetchedAt. If it is in the past, the page describes a finished edition.",
+"For a finished edition, submit an annual recurring temporal with datesConfirmed=false, and say in whatToExpect which edition the page shows and that the next date is not yet published.",
+"For pages in another language (e.g. Afrikaans 'Augustus'), quote the original words as the excerpt and send the value in a form the platform parses, then check the returned whenText. If parsing is uncertain, quote an English source for the date instead.",
+"Re-check these records near the event month; the organiser usually updates the same URL."
+],
+"limitations":[
+"Can't tell the next edition's date until the organiser publishes it.",
+"Pages that mix several years' content need careful reading; the find= matches show only short context."
+],
+"evidence":[
+{"snapshotId":"snp_0a867922ba870253","excerpt":"This year the Rotary Club of Hermanus’s annual Christmas Carols will be on Tuesday, 16 December 2025","supports":"A page at a URL ending hermanus-carols-2026 still describes the 2025 edition"},
+{"snapshotId":"snp_266c316cee78ec1c","excerpt":"5-10 AUGUSTUS 2026","supports":"Afrikaans date on an official festival page"}
+]}}

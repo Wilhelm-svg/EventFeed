@@ -1,0 +1,164 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_b7684a77607d",
+    "recordId": "evt_b4d8d95350d8",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Hermanus Country Market",
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 2,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "timezone": "Africa/Johannesburg",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "09:00",
+          "endTime": "14:00"
+        },
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/",
+        "reviewId": "rev_a136b5261f2a"
+      },
+      {
+        "index": 3,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": true,
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 4,
+        "field": "venue",
+        "status": "accepted",
+        "value": "Hermanus Cricket Club",
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 5,
+        "field": "address",
+        "status": "accepted",
+        "value": "Corner of Fairways Avenue & Jose Burman Drive, Hermanus",
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 6,
+        "field": "description",
+        "status": "accepted",
+        "value": "Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.",
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 7,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://hermanuscountrymarket.co.za",
+        "tier": 1,
+        "source": "https://hermanuscountrymarket.co.za/"
+      },
+      {
+        "index": 8,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "culinary",
+            "family-friendly",
+            "market",
+            "music",
+            "pet-friendly"
+          ],
+          "unmappedTags": [
+            "artisan",
+            "handmade"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "artisan",
+      "handmade"
+    ],
+    "record": {
+      "id": "evt_b4d8d95350d8",
+      "type": "event",
+      "version": 1,
+      "name": "Hermanus Country Market",
+      "town": "Hermanus",
+      "whenText": "Every Saturday, 09:00–14:00 (local time, Africa/Johannesburg)",
+      "tags": [
+        "culinary",
+        "family-friendly",
+        "market",
+        "music",
+        "pet-friendly"
+      ],
+      "decisionReady": false,
+      "missingInformation": [],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Created evt_b4d8d95350d8 (v1): 8 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_b4d8d95350d8"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: artisan, handmade. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "artisan"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

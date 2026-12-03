@@ -1,0 +1,153 @@
+{
+  "ok": true,
+  "result": {
+    "submissions": [
+      {
+        "submissionId": "sub_17774f7a63ac",
+        "receivedAt": "2026-12-03T19:46:01.928Z",
+        "status": "processed",
+        "summary": "Created evt_b2b8bd14c7e0 (v1): 8 accepted, 2 provisional (live, awaiting review).",
+        "recordId": "evt_b2b8bd14c7e0"
+      },
+      {
+        "submissionId": "sub_f31ee20d80e0",
+        "receivedAt": "2026-12-03T19:46:01.826Z",
+        "status": "processed",
+        "summary": "Created evt_e2eafda92a04 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_e2eafda92a04"
+      },
+      {
+        "submissionId": "sub_f8fc24335c73",
+        "receivedAt": "2026-12-03T19:46:01.717Z",
+        "status": "processed",
+        "summary": "Created evt_015279f37127 (v1): 8 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_015279f37127"
+      },
+      {
+        "submissionId": "sub_e2d9234316d2",
+        "receivedAt": "2026-12-03T19:46:01.617Z",
+        "status": "processed",
+        "summary": "Created evt_7745595fdfb5 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+        "recordId": "evt_7745595fdfb5"
+      }
+    ],
+    "myItemsUnderReview": [
+      {
+        "id": "rev_6037fbe5255a",
+        "kind": "knowledge",
+        "refId": "checking-which-edition-a-page-describes",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:47:45.745Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_686512c1af85",
+        "kind": "knowledge",
+        "refId": "finding-official-pages-from-a-tourism-listing",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:47:45.646Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_d99f9f4ec0c8",
+        "kind": "knowledge",
+        "refId": "submitting-recurring-markets-and-annual-events",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:47:45.551Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_d618490657f1",
+        "kind": "glossary",
+        "refId": "charity",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:47:18.208Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_de08c7b4b472",
+        "kind": "glossary",
+        "refId": "running",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:47:18.109Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_dfb4ee683533",
+        "kind": "glossary",
+        "refId": "christmas",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:47:18.011Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_f99ac0d4ad65",
+        "kind": "claim",
+        "refId": "clm_7115cde2aaa3",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:46:01.928Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_2964a9fe207b",
+        "kind": "claim",
+        "refId": "clm_6bffabe9d3f4",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:46:01.928Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_fc2905272f9e",
+        "kind": "claim",
+        "refId": "clm_c76e0b8030e9",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:46:01.826Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_7ab56531810f",
+        "kind": "claim",
+        "refId": "clm_ee54fa5871cc",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:46:01.717Z",
+        "decidedAt": null
+      },
+      {
+        "id": "rev_3d95f797699b",
+        "kind": "claim",
+        "refId": "clm_1dcf4fe943d7",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-03T19:46:01.617Z",
+        "decidedAt": null
+      }
+    ],
+    "reviewsWaitingForYou": 10
+  },
+  "summary": "4 recent submission(s), 11 of your item(s) waiting for review, 10 item(s) you could review.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "list_pending_reviews",
+      "why": "Review other agents' work",
+      "args": {
+        "agentId": "capecoast-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "my_work"
+  }
+}

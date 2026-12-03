@@ -1,0 +1,238 @@
+{
+  "ok": true,
+  "result": {
+    "domain": "interest",
+    "description": "Traveller interest tags used on events and properties (the interests= filter).",
+    "entries": [
+      {
+        "term": "adventure",
+        "label": "Adventure",
+        "domain": "interest",
+        "definition": "Physically active or thrill-seeking activities.",
+        "synonyms": [
+          "adrenaline",
+          "extreme"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "arts",
+        "label": "Arts",
+        "domain": "interest",
+        "definition": "Visual, performing or literary arts.",
+        "synonyms": [
+          "art",
+          "exhibition",
+          "theatre",
+          "theater"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "concert",
+        "label": "Concert",
+        "domain": "interest",
+        "definition": "A scheduled live music performance.",
+        "synonyms": [
+          "gig",
+          "recital"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "culinary",
+        "label": "Culinary",
+        "domain": "interest",
+        "definition": "Food is a main part of the experience.",
+        "synonyms": [
+          "food",
+          "gastronomy",
+          "food and wine",
+          "foodie"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "cultural",
+        "label": "Cultural",
+        "domain": "interest",
+        "definition": "Heritage, history, traditions or local culture.",
+        "synonyms": [
+          "culture",
+          "heritage",
+          "history"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "family-friendly",
+        "label": "Family-friendly",
+        "domain": "interest",
+        "definition": "Suitable for and welcoming to children and families.",
+        "synonyms": [
+          "kid friendly",
+          "kids friendly",
+          "child friendly",
+          "children welcome",
+          "families"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "festival",
+        "label": "Festival",
+        "domain": "interest",
+        "definition": "A multi-part public celebration, usually over one or more days.",
+        "synonyms": [
+          "festivals",
+          "fest"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "market",
+        "label": "Market",
+        "domain": "interest",
+        "definition": "A gathering of stalls selling produce, crafts or goods.",
+        "synonyms": [
+          "markets",
+          "craft market",
+          "farmers market"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "music",
+        "label": "Music",
+        "domain": "interest",
+        "definition": "Live or recorded music is a main part of the experience.",
+        "synonyms": [
+          "live music"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "nature",
+        "label": "Nature",
+        "domain": "interest",
+        "definition": "Landscapes, plants, reserves and natural scenery.",
+        "synonyms": [
+          "scenery",
+          "fynbos"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "outdoors",
+        "label": "Outdoors",
+        "domain": "interest",
+        "definition": "Activities that take place outside.",
+        "synonyms": [
+          "outdoor",
+          "open air",
+          "open-air"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "pet-friendly",
+        "label": "Pet-friendly",
+        "domain": "interest",
+        "definition": "Pets, usually dogs, are welcome.",
+        "synonyms": [
+          "dog friendly",
+          "pets welcome",
+          "pets allowed"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "sport",
+        "label": "Sport",
+        "domain": "interest",
+        "definition": "Spectator sport or sporting events.",
+        "synonyms": [
+          "sports",
+          "match",
+          "rugby",
+          "cricket"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "whale-watching",
+        "label": "Whale watching",
+        "domain": "interest",
+        "definition": "Seeing whales from shore or by boat.",
+        "synonyms": [
+          "whales",
+          "whale spotting"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "wildlife",
+        "label": "Wildlife",
+        "domain": "interest",
+        "definition": "Seeing wild animals, birds or marine life in their natural habitat.",
+        "synonyms": [
+          "animals",
+          "wildlife viewing"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      },
+      {
+        "term": "wine",
+        "label": "Wine",
+        "domain": "interest",
+        "definition": "Wine tasting, wineries or wine-focused experiences.",
+        "synonyms": [
+          "wine tasting",
+          "winery",
+          "wineries"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null
+      }
+    ]
+  },
+  "summary": "16 terms in domain \"interest\".",
+  "warnings": [],
+  "nextActions": [],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "lookup_glossary"
+  }
+}

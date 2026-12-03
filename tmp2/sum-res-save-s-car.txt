@@ -1,0 +1,13 @@
+HTTP 201 Created evt_015279f37127 (v1): 8 accepted, 1 provisional (live, awaiting review).
+warnings: []
+  name: accepted   "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)"
+  town: accepted   "Hermanus"
+  venue: accepted   "Attie Bishop Field, next to the Hermanus Sports Club"
+  officialUrl: accepted   "https://rotaryhermanus.co.za/hermanus-carols-2026"
+  description: accepted   "The Rotary Club of Hermanus's annual open-air Christmas carols evening: picnic under the stars, Father Christmas and kids' fun activities, live performers, a Nativity play and carols, closing with the 'Hermanus Wave' singing of Silent Night. Proceeds benefit early childhood development projects."
+  temporal: provisional   {"type":"recurring","frequency":"annual","timezone":"Africa/Johannesburg","months":[12],"typicalDates":"mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00)"}
+  datesConfirmed: accepted   false
+  whatToExpect: accepted   "The organiser page (URL says 2026) still describes the 2025 edition; 2026 date not yet published there. Bring a picnic, blankets or chairs; no paper song sheets or candles; a tent covers the stage in bad weather."
+  tags: accepted   {"tags":["family-friendly","music","outdoors"],"unmappedTags":["charity","christmas"]}
+recordId: "evt_015279f37127"
+unmappedTags: ["charity","christmas"]

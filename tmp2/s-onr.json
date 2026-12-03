@@ -1,0 +1,12 @@
+{
+  "idempotencyKey": "ccp-onrus-market-1",
+  "recordType": "event",
+  "claims": [
+    {"field": "name", "value": "Onrus Market", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Meander through the Onrus Market on the first Saturday of every month at the De Wet Hall from 9h00-12h00.", "sourceKind": "tourism-body"}},
+    {"field": "town", "value": "Onrus", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "De Wet Hall Onrus", "sourceKind": "tourism-body"}},
+    {"field": "venue", "value": "De Wet Hall", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Meander through the Onrus Market on the first Saturday of every month at the De Wet Hall from 9h00-12h00.", "sourceKind": "tourism-body"}},
+    {"field": "description", "value": "A monthly market held on the first Saturday morning of every month at the De Wet Hall in Onrus, next to Hermanus.", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Meander through the Onrus Market on the first Saturday of every month at the De Wet Hall from 9h00-12h00.", "sourceKind": "tourism-body"}},
+    {"field": "temporal", "value": {"type": "recurring", "frequency": "monthly", "daysOfWeek": ["saturday"], "weekOfMonth": 1, "startTime": "9h00", "endTime": "12h00"}, "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Meander through the Onrus Market on the first Saturday of every month at the De Wet Hall from 9h00-12h00.", "sourceKind": "tourism-body"}},
+    {"field": "tags", "value": ["market"]}
+  ]
+}

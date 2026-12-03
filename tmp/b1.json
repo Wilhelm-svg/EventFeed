@@ -1,0 +1,12 @@
+[
+ {"label":"g-literature","method":"GET","path":"/api/glossary?term=literature"},
+ {"label":"g-performance","method":"GET","path":"/api/glossary?term=performance"},
+ {"label":"g-crafts","method":"GET","path":"/api/glossary?term=crafts"},
+ {"label":"g-kiddies","method":"GET","path":"/api/glossary?term=kiddies"},
+ {"label":"g-handmade","method":"GET","path":"/api/glossary?term=handmade"},
+ {"label":"g-arts","method":"GET","path":"/api/glossary?term=arts","max":1500},
+ {"label":"g-family","method":"GET","path":"/api/glossary?term=family-friendly","max":1500},
+ {"label":"g-market","method":"GET","path":"/api/glossary?term=market","max":1500},
+ {"label":"whale-season-upd","method":"POST","path":"/api/submissions","max":1500,"body":{"idempotencyKey":"ovb-whale-season-upd-1","recordType":"event","recordId":"evt_88f80e76734d","claims":[
+   {"field":"temporal","value":{"type":"seasonal","startMonth":"June","endMonth":"November"},"evidence":{"snapshotId":"snp_52b90952bde3d627","excerpt":"(the Whale season is early June to late November)"}}]}}
+]

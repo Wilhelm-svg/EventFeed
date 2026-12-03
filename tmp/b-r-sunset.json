@@ -1,0 +1,139 @@
+{
+  "ok": true,
+  "result": {
+    "id": "evt_976384d4e542",
+    "type": "event",
+    "version": 1,
+    "name": "FynArts Old Harbour Sunset Concert 2027",
+    "town": "Hermanus",
+    "whenText": "Saturday, 6 March 2027 (local time, Africa/Johannesburg)",
+    "tags": [
+      "concert",
+      "music",
+      "outdoors"
+    ],
+    "decisionReady": false,
+    "missingInformation": [],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "matchReasons": [],
+    "data": {
+      "name": "FynArts Old Harbour Sunset Concert 2027",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "dated",
+        "startDate": "2027-03-06",
+        "timezone": "Africa/Johannesburg"
+      },
+      "datesConfirmed": true,
+      "venue": "Old Harbour",
+      "officialUrl": "https://www.hermanusfynarts.co.za",
+      "tags": [
+        "concert",
+        "music",
+        "outdoors"
+      ],
+      "unmappedTags": [
+        "sunset"
+      ]
+    },
+    "provenance": {
+      "name": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      },
+      "town": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts runs activities throughout the year in support of education, training and development programme in the greater Hermanus area",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      },
+      "region": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "country": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "temporal": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "provisional",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      },
+      "datesConfirmed": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026 FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      },
+      "venue": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      },
+      "officialUrl": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      },
+      "tags": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.781Z"
+      }
+    },
+    "conflicts": [],
+    "pendingChanges": [],
+    "fieldsNotYetResearched": [
+      "description",
+      "address",
+      "bookingUrl",
+      "ticketPrice",
+      "status",
+      "whatToExpect"
+    ],
+    "updatedAt": "2026-12-03T19:44:57.781Z"
+  },
+  "summary": "event evt_976384d4e542 \"FynArts Old Harbour Sunset Concert 2027\", version 1. Not decision-ready: temporal unreviewed.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "submit_findings",
+      "why": "Add missing fields with evidence: description, address, bookingUrl, ticketPrice, status, whatToExpect",
+      "args": {
+        "recordType": "event",
+        "recordId": "evt_976384d4e542"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_record"
+  }
+}

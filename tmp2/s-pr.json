@@ -1,0 +1,16 @@
+{
+  "idempotencyKey": "ccp-hermanus-parkrun-1",
+  "recordType": "event",
+  "claims": [
+    {"field": "name", "value": "Hermanus parkrun", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Hermanus parkrun is family and dog friendly!", "sourceKind": "tourism-body"}},
+    {"field": "town", "value": "Hermanus", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Find us at Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus.", "sourceKind": "tourism-body"}},
+    {"field": "venue", "value": "Forest Adventures, Hemel-en-Aarde Valley", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Find us at Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus.", "sourceKind": "tourism-body"}},
+    {"field": "address", "value": "Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Find us at Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus.", "sourceKind": "tourism-body"}},
+    {"field": "officialUrl", "value": "http://www.parkrun.co.za/hermanus", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "http://www.parkrun.co.za/hermanus", "sourceKind": "tourism-body"}},
+    {"field": "description", "value": "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly.", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Join us for a free, timed 5km run/walk at 08:00 every Saturday.", "sourceKind": "tourism-body"}},
+    {"field": "temporal", "value": {"type": "recurring", "frequency": "weekly", "daysOfWeek": ["saturday"], "startTime": "08:00"}, "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Join us for a free, timed 5km run/walk at 08:00 every Saturday.", "sourceKind": "tourism-body"}},
+    {"field": "ticketPrice", "value": "free", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Join us for a free, timed 5km run/walk at 08:00 every Saturday.", "sourceKind": "tourism-body"}},
+    {"field": "whatToExpect", "value": "Runs rain or shine; you set your own pace.", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Rain or shine!", "sourceKind": "tourism-body"}},
+    {"field": "tags", "value": ["family friendly", "dog friendly", "outdoors", "running", "parkrun"]}
+  ]
+}

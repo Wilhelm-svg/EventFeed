@@ -1,0 +1,13 @@
+{
+  "idempotencyKey": "ccp-kalfiefees-1",
+  "recordType": "event",
+  "claims": [
+    {"field": "name", "value": "Kalfiefees Hermanus Kunstefees", "evidence": {"snapshotId": "snp_266c316cee78ec1c", "excerpt": "Kalfiefees Hermanus Kunstefees", "sourceKind": "official"}},
+    {"field": "town", "value": "Hermanus", "evidence": {"snapshotId": "snp_266c316cee78ec1c", "excerpt": "Kalfiefees Hermanus Kunstefees", "sourceKind": "official"}},
+    {"field": "officialUrl", "value": "https://kalfiefees-hermanus.co.za/", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "https://kalfiefees-hermanus.co.za/", "sourceKind": "tourism-body"}},
+    {"field": "description", "value": "A mostly Afrikaans arts festival in Hermanus with drama, comedy, music, dance, children's theatre, book talks, art and lifestyle; festival-goers can enjoy local cuisine and buy the work of local crafters.", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "The mostly Afrikaans festival, which is held around National Women’s day in August, offers some of the best national and local theatrical productions. Festival-goers can enjoy local cuisine and view and purchase the work of local crafters.", "sourceKind": "tourism-body"}},
+    {"field": "temporal", "value": {"type": "recurring", "frequency": "annual", "months": [8], "typicalDates": "around National Women's Day (9 August)"}, "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "held around National Women’s day in August", "sourceKind": "tourism-body"}},
+    {"field": "datesConfirmed", "value": false},
+    {"field": "tags", "value": ["festival", "theatre", "music", "food", "family friendly", "afrikaans"]}
+  ]
+}

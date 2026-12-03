@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "result": {
+    "matches": [
+      {
+        "term": "arts",
+        "label": "Arts",
+        "domain": "interest",
+        "definition": "Visual, performing or literary arts.",
+        "synonyms": [
+          "art",
+          "exhibition",
+          "theatre",
+          "theater"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null,
+        "resolvedVia": "term"
+      }
+    ]
+  },
+  "summary": "\"arts\" → arts (interest, via term).",
+  "warnings": [],
+  "nextActions": [],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "lookup_glossary"
+  }
+}

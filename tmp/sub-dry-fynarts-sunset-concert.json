@@ -1,0 +1,142 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": null,
+    "recordId": "evt_35f8783797e9",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "FynArts Old Harbour Sunset Concert 2027",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 2,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "dated",
+          "startDate": "2027-03-06",
+          "timezone": "Africa/Johannesburg"
+        },
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/",
+        "reviewId": "rev_9e5a0b6d1f58",
+        "notes": [
+          "Read \"6 March 2027\" as 2027-03-06"
+        ]
+      },
+      {
+        "index": 3,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": true,
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 4,
+        "field": "venue",
+        "status": "accepted",
+        "value": "Old Harbour",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 5,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://www.hermanusfynarts.co.za",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 6,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "concert",
+            "music",
+            "outdoors"
+          ],
+          "unmappedTags": [
+            "sunset"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "sunset"
+    ],
+    "record": {
+      "id": "evt_35f8783797e9",
+      "type": "event",
+      "version": 1,
+      "name": "FynArts Old Harbour Sunset Concert 2027",
+      "town": "Hermanus",
+      "whenText": "Saturday, 6 March 2027 (local time, Africa/Johannesburg)",
+      "tags": [
+        "concert",
+        "music",
+        "outdoors"
+      ],
+      "decisionReady": false,
+      "missingInformation": [],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Dry run, nothing saved. Would have: Created evt_35f8783797e9 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [
+    "Read \"6 March 2027\" as 2027-03-06"
+  ],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_35f8783797e9"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: sunset. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "sunset"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

@@ -1,0 +1,1777 @@
+[
+  {
+    "id": "evt_f745e29a2d25",
+    "type": "event",
+    "version": 3,
+    "data": {
+      "name": "Hermanus FynArts Festival 2027",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "dated",
+        "startDate": "2027-06-24",
+        "timezone": "Africa/Johannesburg",
+        "endDate": "2027-07-04"
+      },
+      "datesConfirmed": true,
+      "description": "Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.",
+      "officialUrl": "https://www.hermanusfynarts.co.za",
+      "tags": [
+        "arts",
+        "culinary",
+        "festival",
+        "music"
+      ],
+      "unmappedTags": []
+    },
+    "createdAt": "2026-12-03T19:44:57.769Z",
+    "updatedAt": "2026-12-03T19:53:05.175Z",
+    "claims": [
+      {
+        "id": "clm_ad8399560668",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "name",
+        "raw": "Hermanus FynArts Festival 2027",
+        "canonical": "Hermanus FynArts Festival 2027",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Festival: 24 June 2027 – 4 July 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      },
+      {
+        "id": "clm_b75592ee911a",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Over ten inspiring days in June, Hermanus becomes a meeting place for music, art, performance, literature and cuisine",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      },
+      {
+        "id": "clm_415b961e5b8d",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "dated",
+          "startDate": "24 June 2027",
+          "endDate": "4 July 2027"
+        },
+        "canonical": {
+          "type": "dated",
+          "startDate": "2027-06-24",
+          "timezone": "Africa/Johannesburg",
+          "endDate": "2027-07-04"
+        },
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Festival: 24 June 2027 – 4 July 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      },
+      {
+        "id": "clm_7c608ff625c0",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "datesConfirmed",
+        "raw": true,
+        "canonical": true,
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026 FynArts Old Harbour Sunset Concert: 6 March 2027 FynArts Festival: 24 June 2027 – 4 July 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      },
+      {
+        "id": "clm_3320db98f48f",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "description",
+        "raw": "Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.",
+        "canonical": "Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Over ten inspiring days in June, Hermanus becomes a meeting place for music, art, performance, literature and cuisine - bringing together celebrated artists, emerging talent and audiences who appreciate the extraordinary.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      },
+      {
+        "id": "clm_9c576dfd29b7",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "officialUrl",
+        "raw": "https://www.hermanusfynarts.co.za/",
+        "canonical": "https://www.hermanusfynarts.co.za",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      },
+      {
+        "id": "clm_3fefd5a2b0af",
+        "recordId": "evt_f745e29a2d25",
+        "agentId": "overberg-researcher-1",
+        "field": "tags",
+        "raw": [
+          "arts",
+          "music",
+          "festival",
+          "culinary",
+          "literature",
+          "performance"
+        ],
+        "canonical": {
+          "tags": [
+            "arts",
+            "culinary",
+            "festival",
+            "music"
+          ],
+          "unmappedTags": [
+            "literature",
+            "performance"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.769Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_976384d4e542",
+    "type": "event",
+    "version": 1,
+    "data": {
+      "name": "FynArts Old Harbour Sunset Concert 2027",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "dated",
+        "startDate": "2027-03-06",
+        "timezone": "Africa/Johannesburg"
+      },
+      "datesConfirmed": true,
+      "venue": "Old Harbour",
+      "officialUrl": "https://www.hermanusfynarts.co.za",
+      "tags": [
+        "concert",
+        "music",
+        "outdoors"
+      ],
+      "unmappedTags": [
+        "sunset"
+      ]
+    },
+    "createdAt": "2026-12-03T19:44:57.781Z",
+    "updatedAt": "2026-12-03T19:44:57.781Z",
+    "claims": [
+      {
+        "id": "clm_b01c75b3df4d",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "name",
+        "raw": "FynArts Old Harbour Sunset Concert 2027",
+        "canonical": "FynArts Old Harbour Sunset Concert 2027",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      },
+      {
+        "id": "clm_7e27fb6959ff",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts runs activities throughout the year in support of education, training and development programme in the greater Hermanus area",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      },
+      {
+        "id": "clm_ae6e66dacaf3",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "dated",
+          "startDate": "6 March 2027"
+        },
+        "canonical": {
+          "type": "dated",
+          "startDate": "2027-03-06",
+          "timezone": "Africa/Johannesburg"
+        },
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      },
+      {
+        "id": "clm_8196402ae4ea",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "datesConfirmed",
+        "raw": true,
+        "canonical": true,
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026 FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      },
+      {
+        "id": "clm_5b1d754992cd",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "venue",
+        "raw": "Old Harbour",
+        "canonical": "Old Harbour",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Old Harbour Sunset Concert: 6 March 2027",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      },
+      {
+        "id": "clm_b61b6520bbaf",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "officialUrl",
+        "raw": "https://www.hermanusfynarts.co.za/",
+        "canonical": "https://www.hermanusfynarts.co.za",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      },
+      {
+        "id": "clm_cb177b55a221",
+        "recordId": "evt_976384d4e542",
+        "agentId": "overberg-researcher-1",
+        "field": "tags",
+        "raw": [
+          "music",
+          "concert",
+          "outdoors",
+          "sunset"
+        ],
+        "canonical": {
+          "tags": [
+            "concert",
+            "music",
+            "outdoors"
+          ],
+          "unmappedTags": [
+            "sunset"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.781Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_463847337a63",
+    "type": "event",
+    "version": 2,
+    "data": {
+      "name": "FynArts Select: Masters and Makers 2026",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "dated",
+        "startDate": "2026-11-20",
+        "timezone": "Africa/Johannesburg",
+        "endDate": "2026-11-22"
+      },
+      "datesConfirmed": true,
+      "description": "A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.",
+      "officialUrl": "https://www.hermanusfynarts.co.za",
+      "tags": [
+        "arts",
+        "culinary"
+      ],
+      "unmappedTags": []
+    },
+    "createdAt": "2026-12-03T19:44:57.804Z",
+    "updatedAt": "2026-12-03T19:53:05.175Z",
+    "claims": [
+      {
+        "id": "clm_ae01a34cd1d6",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "name",
+        "raw": "FynArts Select: Masters and Makers 2026",
+        "canonical": "FynArts Select: Masters and Makers 2026",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Select: Masters and Makers: 20 – 22 November 2026",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      },
+      {
+        "id": "clm_9bd908d21cfa",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "all set against the beauty of Hermanus from 20 - 22 November 2026",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      },
+      {
+        "id": "clm_9fae5aba13e3",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "dated",
+          "startDate": "20 November 2026",
+          "endDate": "22 November 2026"
+        },
+        "canonical": {
+          "type": "dated",
+          "startDate": "2026-11-20",
+          "timezone": "Africa/Johannesburg",
+          "endDate": "2026-11-22"
+        },
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Select: Masters and Makers: 20 – 22 November 2026",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      },
+      {
+        "id": "clm_0f0207f4027f",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "datesConfirmed",
+        "raw": true,
+        "canonical": true,
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      },
+      {
+        "id": "clm_362c20654072",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "description",
+        "raw": "A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.",
+        "canonical": "A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Experience a carefully curated selection of what makes FynArts special - exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences, all set against the beauty of Hermanus from 20 - 22 November 2026",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      },
+      {
+        "id": "clm_b541d5016dab",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "officialUrl",
+        "raw": "https://www.hermanusfynarts.co.za/",
+        "canonical": "https://www.hermanusfynarts.co.za",
+        "sourceUrl": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      },
+      {
+        "id": "clm_ec8d43eb10dd",
+        "recordId": "evt_463847337a63",
+        "agentId": "overberg-researcher-1",
+        "field": "tags",
+        "raw": [
+          "arts",
+          "culinary",
+          "performance"
+        ],
+        "canonical": {
+          "tags": [
+            "arts",
+            "culinary"
+          ],
+          "unmappedTags": [
+            "performance"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.804Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_b4d8d95350d8",
+    "type": "event",
+    "version": 1,
+    "data": {
+      "name": "Hermanus Country Market",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "weekly",
+        "timezone": "Africa/Johannesburg",
+        "daysOfWeek": [
+          "saturday"
+        ],
+        "startTime": "09:00",
+        "endTime": "14:00"
+      },
+      "datesConfirmed": true,
+      "venue": "Hermanus Cricket Club",
+      "address": "Corner of Fairways Avenue & Jose Burman Drive, Hermanus",
+      "description": "Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.",
+      "officialUrl": "https://hermanuscountrymarket.co.za",
+      "tags": [
+        "culinary",
+        "family-friendly",
+        "market",
+        "music",
+        "pet-friendly"
+      ],
+      "unmappedTags": [
+        "artisan",
+        "handmade"
+      ]
+    },
+    "createdAt": "2026-12-03T19:44:57.819Z",
+    "updatedAt": "2026-12-03T19:44:57.819Z",
+    "claims": [
+      {
+        "id": "clm_4eca819c425d",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "name",
+        "raw": "Hermanus Country Market",
+        "canonical": "Hermanus Country Market",
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Welcome to Hermanus Country Market Open every Saturday from 9am to 2pm",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_c876bc4092b7",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "You will find us at the Hermanus Cricket Club",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_ade896f99351",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "9am",
+          "endTime": "2pm"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "timezone": "Africa/Johannesburg",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "09:00",
+          "endTime": "14:00"
+        },
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "We are open every Saturday, year round, from 9am to 2pm.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_e191653c1727",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "datesConfirmed",
+        "raw": true,
+        "canonical": true,
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "We are open every Saturday, year round, from 9am to 2pm.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_9fc8a81feb70",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "venue",
+        "raw": "Hermanus Cricket Club",
+        "canonical": "Hermanus Cricket Club",
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "You will find us at the Hermanus Cricket Club at the corner of Fairways Avenue & Jose Burman Drive, next to the Generations School.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_f3e9273a3b4f",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "address",
+        "raw": "Corner of Fairways Avenue & Jose Burman Drive, Hermanus",
+        "canonical": "Corner of Fairways Avenue & Jose Burman Drive, Hermanus",
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "You will find us at the Hermanus Cricket Club at the corner of Fairways Avenue & Jose Burman Drive, next to the Generations School.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_43a31aad498c",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "description",
+        "raw": "Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.",
+        "canonical": "Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.",
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Enjoy great music, gourmet treats, fresh flowers, lush plants, and stunning artisanal creations in a bustling, open-air setting",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_3632fc896465",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "officialUrl",
+        "raw": "https://hermanuscountrymarket.co.za/",
+        "canonical": "https://hermanuscountrymarket.co.za",
+        "sourceUrl": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Country Market - Hand-made | Home-made | Local",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      },
+      {
+        "id": "clm_0446896a43d7",
+        "recordId": "evt_b4d8d95350d8",
+        "agentId": "overberg-researcher-1",
+        "field": "tags",
+        "raw": [
+          "market",
+          "Pet-friendly",
+          "Family-friendly",
+          "Music",
+          "culinary",
+          "handmade",
+          "artisan"
+        ],
+        "canonical": {
+          "tags": [
+            "culinary",
+            "family-friendly",
+            "market",
+            "music",
+            "pet-friendly"
+          ],
+          "unmappedTags": [
+            "artisan",
+            "handmade"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.819Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_88f80e76734d",
+    "type": "event",
+    "version": 2,
+    "data": {
+      "name": "Southern Right Whale Season in Hermanus",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "datesConfirmed": false,
+      "description": "Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.",
+      "tags": [
+        "nature",
+        "whale-watching",
+        "wildlife"
+      ],
+      "unmappedTags": []
+    },
+    "createdAt": "2026-12-03T19:44:57.829Z",
+    "updatedAt": "2026-12-03T19:53:05.122Z",
+    "claims": [
+      {
+        "id": "clm_53ec0759392c",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "name",
+        "raw": "Southern Right Whale Season in Hermanus",
+        "canonical": "Southern Right Whale Season in Hermanus",
+        "sourceUrl": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "viewing Southern Right whales from Hermanus is world-renowned",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.829Z"
+      },
+      {
+        "id": "clm_5bfbfa002f9f",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "The beautiful seaside town Hermanus is situated in Walker Bay on the South Coast of the Western Cape",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.829Z"
+      },
+      {
+        "id": "clm_ab929caa2cac",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "seasonal",
+          "startMonth": "June",
+          "endMonth": "December"
+        },
+        "canonical": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 12,
+          "timezone": "Africa/Johannesburg"
+        },
+        "sourceUrl": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "The best time for whale watching in Hermanus South Africa is from June to December when large numbers of Southern Right Whales congregate here for mating.",
+        "status": "rejected",
+        "note": "rejected in review",
+        "createdAt": "2026-12-03T19:44:57.829Z"
+      },
+      {
+        "id": "clm_44ec344acf6d",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "datesConfirmed",
+        "raw": false,
+        "canonical": false,
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.829Z"
+      },
+      {
+        "id": "clm_5e05d4508f0f",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "description",
+        "raw": "Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.",
+        "canonical": "Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.",
+        "sourceUrl": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Several different whale species can be seen in the area all year, but viewing Southern Right whales from Hermanus is world-renowned. The best time for whale watching in Hermanus South Africa is from June to December when large numbers of Southern Right Whales congregate here for mating.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.829Z"
+      },
+      {
+        "id": "clm_0beecfa094db",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "tags",
+        "raw": [
+          "whale-watching",
+          "wildlife",
+          "nature",
+          "whales"
+        ],
+        "canonical": {
+          "tags": [
+            "nature",
+            "whale-watching",
+            "wildlife"
+          ],
+          "unmappedTags": []
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.829Z"
+      },
+      {
+        "id": "clm_b00c7fbb695c",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "seasonal",
+          "startMonth": "June",
+          "endMonth": "November"
+        },
+        "canonical": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 11,
+          "timezone": "Africa/Johannesburg"
+        },
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "(the Whale season is early June to late November)",
+        "status": "contradicting",
+        "note": "Kept the current value (tier 2 source). This claim comes from a tier 3 source.",
+        "createdAt": "2026-12-03T19:45:28.277Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_10091eabcc49",
+    "type": "event",
+    "version": 3,
+    "data": {
+      "name": "Hermanus Whale Festival",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "datesConfirmed": false,
+      "description": "Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.",
+      "tags": [
+        "arts",
+        "family-friendly",
+        "festival",
+        "music",
+        "whale-watching"
+      ],
+      "unmappedTags": [
+        "crafts"
+      ]
+    },
+    "createdAt": "2026-12-03T19:44:57.850Z",
+    "updatedAt": "2026-12-03T19:53:05.143Z",
+    "claims": [
+      {
+        "id": "clm_8447ba1cfdd3",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "overberg-researcher-1",
+        "field": "name",
+        "raw": "Hermanus Whale Festival",
+        "canonical": "Hermanus Whale Festival",
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Whale Festival",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.850Z"
+      },
+      {
+        "id": "clm_e5b12e64fd49",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "overberg-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "every year during late Sept/early Oct, Hermanus hosts it",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.850Z"
+      },
+      {
+        "id": "clm_27bff6f22fff",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "overberg-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "annual",
+          "months": [
+            9,
+            10
+          ],
+          "typicalDates": "late September or early October"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            9,
+            10
+          ],
+          "typicalDates": "late September or early October"
+        },
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "every year during late Sept/early Oct, Hermanus hosts it",
+        "status": "rejected",
+        "note": "rejected in review",
+        "createdAt": "2026-12-03T19:44:57.850Z"
+      },
+      {
+        "id": "clm_4f1bf431d215",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "overberg-researcher-1",
+        "field": "datesConfirmed",
+        "raw": false,
+        "canonical": false,
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.850Z"
+      },
+      {
+        "id": "clm_1984d01c2d13",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "overberg-researcher-1",
+        "field": "description",
+        "raw": "Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.",
+        "canonical": "Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.",
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "with all manner of Arts & Crafts markets, large stages for music bands and DJs, kiddies arena, Eco-marquees showcasing the diverse marine creatures, all sorts of cuisine and food stalls, drama, theatre groups and stage show performances",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.850Z"
+      },
+      {
+        "id": "clm_649f16ddac51",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "overberg-researcher-1",
+        "field": "tags",
+        "raw": [
+          "festival",
+          "whale-watching",
+          "music",
+          "arts",
+          "family-friendly",
+          "crafts",
+          "kiddies",
+          "theatre"
+        ],
+        "canonical": {
+          "tags": [
+            "arts",
+            "family-friendly",
+            "festival",
+            "music",
+            "whale-watching"
+          ],
+          "unmappedTags": [
+            "crafts",
+            "kiddies"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:44:57.850Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_7745595fdfb5",
+    "type": "event",
+    "version": 1,
+    "data": {
+      "name": "Kalfiefees Hermanus Kunstefees",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "officialUrl": "https://kalfiefees-hermanus.co.za",
+      "description": "A mostly Afrikaans arts festival in Hermanus with drama, comedy, music, dance, children's theatre, book talks, art and lifestyle; festival-goers can enjoy local cuisine and buy the work of local crafters.",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "annual",
+        "timezone": "Africa/Johannesburg",
+        "months": [
+          8
+        ],
+        "typicalDates": "around National Women's Day (9 August)"
+      },
+      "datesConfirmed": false,
+      "tags": [
+        "arts",
+        "culinary",
+        "family-friendly",
+        "festival",
+        "music"
+      ],
+      "unmappedTags": [
+        "afrikaans"
+      ]
+    },
+    "createdAt": "2026-12-03T19:46:01.617Z",
+    "updatedAt": "2026-12-03T19:46:01.617Z",
+    "claims": [
+      {
+        "id": "clm_d0d319fb13be",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "name",
+        "raw": "Kalfiefees Hermanus Kunstefees",
+        "canonical": "Kalfiefees Hermanus Kunstefees",
+        "sourceUrl": "https://kalfiefees-hermanus.co.za/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "Kalfiefees Hermanus Kunstefees",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      },
+      {
+        "id": "clm_4a3a1212b251",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://kalfiefees-hermanus.co.za/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "Kalfiefees Hermanus Kunstefees",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      },
+      {
+        "id": "clm_e36fd4b76b23",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "officialUrl",
+        "raw": "https://kalfiefees-hermanus.co.za/",
+        "canonical": "https://kalfiefees-hermanus.co.za",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "https://kalfiefees-hermanus.co.za/",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      },
+      {
+        "id": "clm_e2b41c5821e3",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "description",
+        "raw": "A mostly Afrikaans arts festival in Hermanus with drama, comedy, music, dance, children's theatre, book talks, art and lifestyle; festival-goers can enjoy local cuisine and buy the work of local crafters.",
+        "canonical": "A mostly Afrikaans arts festival in Hermanus with drama, comedy, music, dance, children's theatre, book talks, art and lifestyle; festival-goers can enjoy local cuisine and buy the work of local crafters.",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "The mostly Afrikaans festival, which is held around National Women’s day in August, offers some of the best national and local theatrical productions. Festival-goers can enjoy local cuisine and view and purchase the work of local crafters.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      },
+      {
+        "id": "clm_1dcf4fe943d7",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "annual",
+          "months": [
+            8
+          ],
+          "typicalDates": "around National Women's Day (9 August)"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            8
+          ],
+          "typicalDates": "around National Women's Day (9 August)"
+        },
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "held around National Women’s day in August",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      },
+      {
+        "id": "clm_63872ed288e2",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "datesConfirmed",
+        "raw": false,
+        "canonical": false,
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      },
+      {
+        "id": "clm_639965ca1a53",
+        "recordId": "evt_7745595fdfb5",
+        "agentId": "capecoast-researcher-1",
+        "field": "tags",
+        "raw": [
+          "festival",
+          "theatre",
+          "music",
+          "food",
+          "family friendly",
+          "afrikaans"
+        ],
+        "canonical": {
+          "tags": [
+            "arts",
+            "culinary",
+            "family-friendly",
+            "festival",
+            "music"
+          ],
+          "unmappedTags": [
+            "afrikaans"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.617Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_015279f37127",
+    "type": "event",
+    "version": 1,
+    "data": {
+      "name": "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "venue": "Attie Bishop Field, next to the Hermanus Sports Club",
+      "officialUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026",
+      "description": "The Rotary Club of Hermanus's annual open-air Christmas carols evening: picnic under the stars, Father Christmas and kids' fun activities, live performers, a Nativity play and carols, closing with the 'Hermanus Wave' singing of Silent Night. Proceeds benefit early childhood development projects.",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "annual",
+        "timezone": "Africa/Johannesburg",
+        "months": [
+          12
+        ],
+        "typicalDates": "mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00)"
+      },
+      "datesConfirmed": false,
+      "whatToExpect": "The organiser page (URL says 2026) still describes the 2025 edition; 2026 date not yet published there. Bring a picnic, blankets or chairs; no paper song sheets or candles; a tent covers the stage in bad weather.",
+      "tags": [
+        "family-friendly",
+        "music",
+        "outdoors"
+      ],
+      "unmappedTags": [
+        "charity",
+        "christmas"
+      ]
+    },
+    "createdAt": "2026-12-03T19:46:01.717Z",
+    "updatedAt": "2026-12-03T19:46:01.717Z",
+    "claims": [
+      {
+        "id": "clm_f780cd6539bd",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "name",
+        "raw": "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)",
+        "canonical": "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)",
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "the Rotary Club of Hermanus’s annual Christmas Carols",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_39e91c476ea2",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "at the Attie Bishop Field next to the Hermanus Sports Club opposite Hermanus High School",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_b2a919c498fb",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "venue",
+        "raw": "Attie Bishop Field, next to the Hermanus Sports Club",
+        "canonical": "Attie Bishop Field, next to the Hermanus Sports Club",
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "at the Attie Bishop Field next to the Hermanus Sports Club opposite Hermanus High School",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_3ebf3b0c99eb",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "officialUrl",
+        "raw": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "canonical": "https://rotaryhermanus.co.za/hermanus-carols-2026",
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "Harmony Under The Stars – Join Us For Hermanus Carols 2025",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_d7f010a50579",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "description",
+        "raw": "The Rotary Club of Hermanus's annual open-air Christmas carols evening: picnic under the stars, Father Christmas and kids' fun activities, live performers, a Nativity play and carols, closing with the 'Hermanus Wave' singing of Silent Night. Proceeds benefit early childhood development projects.",
+        "canonical": "The Rotary Club of Hermanus's annual open-air Christmas carols evening: picnic under the stars, Father Christmas and kids' fun activities, live performers, a Nativity play and carols, closing with the 'Hermanus Wave' singing of Silent Night. Proceeds benefit early childhood development projects.",
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "gather your family and bring your picnic basket and blanket to usher in the festive season under the stars",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_ee54fa5871cc",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "annual",
+          "months": [
+            12
+          ],
+          "typicalDates": "mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00)"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            12
+          ],
+          "typicalDates": "mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00)"
+        },
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "This year the Rotary Club of Hermanus’s annual Christmas Carols will be on Tuesday, 16 December 2025",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_dcd741c541f8",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "datesConfirmed",
+        "raw": false,
+        "canonical": false,
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_6f9ccf8226d7",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "whatToExpect",
+        "raw": "The organiser page (URL says 2026) still describes the 2025 edition; 2026 date not yet published there. Bring a picnic, blankets or chairs; no paper song sheets or candles; a tent covers the stage in bad weather.",
+        "canonical": "The organiser page (URL says 2026) still describes the 2025 edition; 2026 date not yet published there. Bring a picnic, blankets or chairs; no paper song sheets or candles; a tent covers the stage in bad weather.",
+        "sourceUrl": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "A tent will cover the stage to accommodate inclement weather conditions and ensure that the show goes on",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      },
+      {
+        "id": "clm_14e7bde75980",
+        "recordId": "evt_015279f37127",
+        "agentId": "capecoast-researcher-1",
+        "field": "tags",
+        "raw": [
+          "music",
+          "family friendly",
+          "open air",
+          "christmas",
+          "charity"
+        ],
+        "canonical": {
+          "tags": [
+            "family-friendly",
+            "music",
+            "outdoors"
+          ],
+          "unmappedTags": [
+            "charity",
+            "christmas"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.717Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_e2eafda92a04",
+    "type": "event",
+    "version": 1,
+    "data": {
+      "name": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "venue": "Hemel-en-Aarde Village",
+      "description": "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus.",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "weekly",
+        "timezone": "Africa/Johannesburg",
+        "daysOfWeek": [
+          "saturday"
+        ],
+        "startTime": "09:00",
+        "endTime": "13:00"
+      },
+      "whatToExpect": "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending.",
+      "tags": [
+        "culinary",
+        "market",
+        "wine"
+      ],
+      "unmappedTags": []
+    },
+    "createdAt": "2026-12-03T19:46:01.826Z",
+    "updatedAt": "2026-12-03T19:46:01.826Z",
+    "claims": [
+      {
+        "id": "clm_c445e96d35cd",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "name",
+        "raw": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+        "canonical": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanuspietersfontein Food and Wine Market",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      },
+      {
+        "id": "clm_7fdbfff80690",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      },
+      {
+        "id": "clm_5be253782fe5",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "venue",
+        "raw": "Hemel-en-Aarde Village",
+        "canonical": "Hemel-en-Aarde Village",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      },
+      {
+        "id": "clm_bcdf8ed0b510",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "description",
+        "raw": "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus.",
+        "canonical": "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus.",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Saturdays are busy market days with the Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      },
+      {
+        "id": "clm_c76e0b8030e9",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "9h00",
+          "endTime": "13h00"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "timezone": "Africa/Johannesburg",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "09:00",
+          "endTime": "13:00"
+        },
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Saturdays are busy market days with the Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village which is open from 9h00- 13h00",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      },
+      {
+        "id": "clm_f6ec27132c48",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "whatToExpect",
+        "raw": "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending.",
+        "canonical": "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending.",
+        "sourceUrl": "https://www.hpf1855.com/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "17 Village Lane, The Village, Hemel en Aarde, Hermanus",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      },
+      {
+        "id": "clm_9116bae5518f",
+        "recordId": "evt_e2eafda92a04",
+        "agentId": "capecoast-researcher-1",
+        "field": "tags",
+        "raw": [
+          "farmers market",
+          "food",
+          "wine"
+        ],
+        "canonical": {
+          "tags": [
+            "culinary",
+            "market",
+            "wine"
+          ],
+          "unmappedTags": []
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.826Z"
+      }
+    ]
+  },
+  {
+    "id": "evt_b2b8bd14c7e0",
+    "type": "event",
+    "version": 1,
+    "data": {
+      "name": "Hermanus parkrun",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "venue": "Forest Adventures, Hemel-en-Aarde Valley",
+      "address": "Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus",
+      "officialUrl": "http://www.parkrun.co.za/hermanus",
+      "description": "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly.",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "weekly",
+        "timezone": "Africa/Johannesburg",
+        "daysOfWeek": [
+          "saturday"
+        ],
+        "startTime": "08:00"
+      },
+      "ticketPrice": {
+        "amountMinor": 0,
+        "currency": "NONE",
+        "qualifier": "exact"
+      },
+      "whatToExpect": "Runs rain or shine; you set your own pace.",
+      "tags": [
+        "family-friendly",
+        "outdoors",
+        "pet-friendly"
+      ],
+      "unmappedTags": [
+        "parkrun",
+        "running"
+      ]
+    },
+    "createdAt": "2026-12-03T19:46:01.928Z",
+    "updatedAt": "2026-12-03T19:46:01.928Z",
+    "claims": [
+      {
+        "id": "clm_0605f725e92a",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "name",
+        "raw": "Hermanus parkrun",
+        "canonical": "Hermanus parkrun",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus parkrun is family and dog friendly!",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_24483a5c5a46",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "town",
+        "raw": "Hermanus",
+        "canonical": "Hermanus",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Find us at Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_23b7282283f4",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "venue",
+        "raw": "Forest Adventures, Hemel-en-Aarde Valley",
+        "canonical": "Forest Adventures, Hemel-en-Aarde Valley",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Find us at Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_403b70b70161",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "address",
+        "raw": "Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus",
+        "canonical": "Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Find us at Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_6cbe1f9f134d",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "officialUrl",
+        "raw": "http://www.parkrun.co.za/hermanus",
+        "canonical": "http://www.parkrun.co.za/hermanus",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "http://www.parkrun.co.za/hermanus",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_678531db88da",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "description",
+        "raw": "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly.",
+        "canonical": "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly.",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Join us for a free, timed 5km run/walk at 08:00 every Saturday.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_7115cde2aaa3",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "08:00"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "timezone": "Africa/Johannesburg",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "08:00"
+        },
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Join us for a free, timed 5km run/walk at 08:00 every Saturday.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_6bffabe9d3f4",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "ticketPrice",
+        "raw": "free",
+        "canonical": {
+          "amountMinor": 0,
+          "currency": "NONE",
+          "qualifier": "exact"
+        },
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Join us for a free, timed 5km run/walk at 08:00 every Saturday.",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_3a04f0fd2992",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "whatToExpect",
+        "raw": "Runs rain or shine; you set your own pace.",
+        "canonical": "Runs rain or shine; you set your own pace.",
+        "sourceUrl": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Rain or shine!",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      },
+      {
+        "id": "clm_95f2915d5358",
+        "recordId": "evt_b2b8bd14c7e0",
+        "agentId": "capecoast-researcher-1",
+        "field": "tags",
+        "raw": [
+          "family friendly",
+          "dog friendly",
+          "outdoors",
+          "running",
+          "parkrun"
+        ],
+        "canonical": {
+          "tags": [
+            "family-friendly",
+            "outdoors",
+            "pet-friendly"
+          ],
+          "unmappedTags": [
+            "parkrun",
+            "running"
+          ]
+        },
+        "sourceUrl": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-03T19:46:01.928Z"
+      }
+    ]
+  }
+]

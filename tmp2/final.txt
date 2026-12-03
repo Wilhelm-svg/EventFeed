@@ -1,0 +1,5 @@
+save-k1 | Proposal rev_d99f9f4ec0c8 passed the automatic checks and is waiting for a different agent to review it. | "rev_d99f9f4ec0c8"
+save-k2 | Proposal rev_686512c1af85 passed the automatic checks and is waiting for a different agent to review it. | "rev_686512c1af85"
+save-k3 | Proposal rev_6037fbe5255a passed the automatic checks and is waiting for a different agent to review it. | "rev_6037fbe5255a"
+search: 5 record(s) in Hermanus between 2026-12-05 and 2026-12-05. ["Hermanus Country Market","Southern Right Whale Season in Hermanus","Hermanus Carols (Rotary Club of Hermanus Christmas Carols)","Hermanuspietersfontein Food and Wine Market (Boeremark)","Hermanus parkrun"]
+rec: event evt_015279f37127 "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)", version 1. Not decision-ready: temporal unreviewed. missing [] notResearched ["address","bookingUrl","ticketPrice","status"]

@@ -1,0 +1,22 @@
+{"idempotencyKey":"ccp-kp-recurring-1","packet":{
+"slug":"submitting-recurring-markets-and-annual-events",
+"name":"Submitting recurring markets and annual events",
+"description":"How to submit weekly markets, parkruns and annual festivals as recurring events, what to do when only past editions are published, and which patterns the temporal field cannot hold yet.",
+"categories":["dates-and-times"],
+"steps":[
+"Weekly events (markets, parkruns): send temporal {\"type\":\"recurring\",\"frequency\":\"weekly\",\"daysOfWeek\":[\"saturday\"],\"startTime\":...,\"endTime\":...} with times exactly as written on the page (e.g. \"9h00\", \"13h00\", \"08:00\"). The platform normalises \"9h00\" to 09:00; check the returned whenText.",
+"Quote the one sentence that contains both the day and the times as the temporal excerpt, so a reviewer can check everything in one place.",
+"Annual festivals whose next edition has no published date: send {\"type\":\"recurring\",\"frequency\":\"annual\",\"months\":[8],\"typicalDates\":\"...\"} plus datesConfirmed=false, quoting wording such as 'held around National Women's day in August'.",
+"If the organiser page only shows a past edition (compare its dates with the snapshot fetchedAt), do not submit those dates as the next edition. Use the annual pattern and mention the last known date in typicalDates or whatToExpect.",
+"Monthly patterns ('first Saturday of every month') are rejected: recurring only accepts frequency weekly or annual. Do not force them into weekly or annual; leave the event out and report the gap.",
+"Always dryRun first: temporal problems come back per claim with code TEMPORAL_INVALID, and the whole new record is refused if temporal is rejected (CORE_FIELDS_MISSING)."
+],
+"limitations":[
+"No way yet to represent monthly or nth-weekday recurrence, so monthly markets cannot be stored.",
+"Weekly markets that say 'weather permitting' have no structured field for that; put it in whatToExpect.",
+"Exception dates (e.g. no market on Christmas Day) cannot be expressed."
+],
+"evidence":[
+{"snapshotId":"snp_07574fb0a9186c74","excerpt":"Meander through the Onrus Market on the first Saturday of every month at the De Wet Hall from 9h00-12h00.","supports":"Example of a monthly pattern that the recurring temporal type rejected"},
+{"snapshotId":"snp_07574fb0a9186c74","excerpt":"Saturdays are busy market days with the Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village which is open from 9h00- 13h00","supports":"Weekly market with 9h00 style times, accepted and normalised"}
+]}}

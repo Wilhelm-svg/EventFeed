@@ -1,0 +1,157 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_f8fc24335c73",
+    "recordId": "evt_015279f37127",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)",
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/"
+      },
+      {
+        "index": 2,
+        "field": "venue",
+        "status": "accepted",
+        "value": "Attie Bishop Field, next to the Hermanus Sports Club",
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/"
+      },
+      {
+        "index": 3,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://rotaryhermanus.co.za/hermanus-carols-2026",
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/"
+      },
+      {
+        "index": 4,
+        "field": "description",
+        "status": "accepted",
+        "value": "The Rotary Club of Hermanus's annual open-air Christmas carols evening: picnic under the stars, Father Christmas and kids' fun activities, live performers, a Nativity play and carols, closing with the 'Hermanus Wave' singing of Silent Night. Proceeds benefit early childhood development projects.",
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/"
+      },
+      {
+        "index": 5,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            12
+          ],
+          "typicalDates": "mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00)"
+        },
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+        "reviewId": "rev_7ab56531810f"
+      },
+      {
+        "index": 6,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": false
+      },
+      {
+        "index": 7,
+        "field": "whatToExpect",
+        "status": "accepted",
+        "value": "The organiser page (URL says 2026) still describes the 2025 edition; 2026 date not yet published there. Bring a picnic, blankets or chairs; no paper song sheets or candles; a tent covers the stage in bad weather.",
+        "tier": 1,
+        "source": "https://rotaryhermanus.co.za/hermanus-carols-2026/"
+      },
+      {
+        "index": 8,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "family-friendly",
+            "music",
+            "outdoors"
+          ],
+          "unmappedTags": [
+            "charity",
+            "christmas"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "charity",
+      "christmas"
+    ],
+    "record": {
+      "id": "evt_015279f37127",
+      "type": "event",
+      "version": 1,
+      "name": "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)",
+      "town": "Hermanus",
+      "whenText": "Every year in December. mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00) (local time, Africa/Johannesburg). Dates not yet confirmed.",
+      "tags": [
+        "family-friendly",
+        "music",
+        "outdoors"
+      ],
+      "decisionReady": false,
+      "missingInformation": [],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Created evt_015279f37127 (v1): 8 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_015279f37127"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: charity, christmas. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "charity"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

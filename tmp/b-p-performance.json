@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_ad8726e8e7ee",
+    "status": "pending_review",
+    "change": {
+      "kind": "add_synonym",
+      "term": "arts",
+      "synonym": "performance",
+      "reason": "Performing arts fall under arts ('Visual, performing or literary arts'). hermanusfynarts.co.za lists 'Performances' as an event category and 'memorable performances'; tag 'performance' was unmapped on two FynArts records."
+    }
+  },
+  "summary": "Proposal rev_ad8726e8e7ee passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "overberg-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_glossary_change"
+  }
+}

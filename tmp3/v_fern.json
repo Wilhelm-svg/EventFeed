@@ -1,0 +1,2 @@
+502
+{"ok":false,"result":null,"summary":"The page redirected more than 5 times.","warnings":[],"error":{"code":"TOO_MANY_REDIRECTS","message":"The page redirected more than 5 times.","problems":[],"suggestions":[]},"nextActions":[],"meta":{"apiVersion":"1.0","glossaryVersion":1,"tool":"fetch_source"}}

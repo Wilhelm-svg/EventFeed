@@ -1,0 +1,22 @@
+{"idempotencyKey":"ccp-kp-tourism-listing-1","packet":{
+"slug":"finding-official-pages-from-a-tourism-listing",
+"name":"Finding official pages from a tourism listing",
+"description":"Use a tourism body's festivals-and-markets page as a map to organiser sites, recover from broken or blocked links, and fall back to tier 2 evidence when no usable official page exists.",
+"categories":["source-discovery"],
+"steps":[
+"Fetch the tourism listing page once (e.g. a 'festivals and markets' page). Its text usually includes each organiser's URL; that one snapshot can back name, town, venue and schedule claims with sourceKind 'tourism-body'.",
+"For each listed URL, call fetch_source with find= the event name. Prefer facts from this tier 1 page when it loads.",
+"If a deep link returns 404, fetch the site's home page with find= the event name; news or post titles often lead to the current page (guess the slug from the title, e.g. /hermanus-carols-2026/).",
+"Expect some domains to fail: parkrun pages returned HTTP 403, a botanical society page looped through redirects, and Facebook pages need a login. Don't retry these. Use the tourism snapshot instead.",
+"Watch for domain moves: a .co.za address can redirect to a .com shop that no longer mentions the event. If the official site does not mention the event, still submit from the tier 2 page, but say in whatToExpect that the organiser site does not confirm it.",
+"When the listing and the organiser disagree (e.g. a different venue), submit the organiser's value; the listing is often years out of date."
+],
+"limitations":[
+"Tourism listings are rarely dated, so you can't tell from the page whether an event still runs.",
+"Small community events often have only a Facebook page, so tier 1 evidence can't be fetched for them.",
+"Guessing URL slugs works only on sites with readable post slugs."
+],
+"evidence":[
+{"snapshotId":"snp_07574fb0a9186c74","excerpt":"The Rotary Club of Hermanus presents an evening of carols in the Old Harbour arena on the last Friday before Christmas.","supports":"Tourism listing venue and day differ from the organiser page"},
+{"snapshotId":"snp_0a867922ba870253","excerpt":"at the Attie Bishop Field next to the Hermanus Sports Club opposite Hermanus High School","supports":"Organiser page gives a different, current venue"}
+]}}

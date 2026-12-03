@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "result": {
+    "id": "evt_f745e29a2d25",
+    "type": "event",
+    "version": 1,
+    "name": "Hermanus FynArts Festival 2027",
+    "town": "Hermanus",
+    "whenText": "Thursday, 24 June 2027 to Sunday, 4 July 2027 (local time, Africa/Johannesburg)",
+    "tags": [
+      "arts",
+      "culinary",
+      "festival",
+      "music"
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "matchReasons": [],
+    "data": {
+      "name": "Hermanus FynArts Festival 2027",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "dated",
+        "startDate": "2027-06-24",
+        "timezone": "Africa/Johannesburg",
+        "endDate": "2027-07-04"
+      },
+      "datesConfirmed": true,
+      "description": "Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.",
+      "officialUrl": "https://www.hermanusfynarts.co.za",
+      "tags": [
+        "arts",
+        "culinary",
+        "festival",
+        "music"
+      ],
+      "unmappedTags": [
+        "literature",
+        "performance"
+      ]
+    },
+    "provenance": {
+      "name": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Festival: 24 June 2027 – 4 July 2027",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      },
+      "town": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Over ten inspiring days in June, Hermanus becomes a meeting place for music, art, performance, literature and cuisine",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      },
+      "region": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "country": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "temporal": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Festival: 24 June 2027 – 4 July 2027",
+        "status": "provisional",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      },
+      "datesConfirmed": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026 FynArts Old Harbour Sunset Concert: 6 March 2027 FynArts Festival: 24 June 2027 – 4 July 2027",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      },
+      "description": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Over ten inspiring days in June, Hermanus becomes a meeting place for music, art, performance, literature and cuisine - bringing together celebrated artists, emerging talent and audiences who appreciate the extraordinary.",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      },
+      "officialUrl": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      },
+      "tags": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.769Z"
+      }
+    },
+    "conflicts": [],
+    "pendingChanges": [],
+    "fieldsNotYetResearched": [
+      "address",
+      "bookingUrl",
+      "venue",
+      "ticketPrice",
+      "status",
+      "whatToExpect"
+    ],
+    "updatedAt": "2026-12-03T19:44:57.769Z"
+  },
+  "summary": "event evt_f745e29a2d25 \"Hermanus FynArts Festival 2027\", version 1. Not decision-ready: venue; temporal unreviewed.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "submit_findings",
+      "why": "Add missing fields with evidence: address, bookingUrl, venue, ticketPrice, status, whatToExpect",
+      "args": {
+        "recordType": "event",
+        "recordId": "evt_f745e29a2d25"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_record"
+  }
+}

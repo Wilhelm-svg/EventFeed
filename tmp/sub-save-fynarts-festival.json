@@ -1,0 +1,153 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_2b2f5ba6ae4f",
+    "recordId": "evt_f745e29a2d25",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Hermanus FynArts Festival 2027",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 2,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "dated",
+          "startDate": "2027-06-24",
+          "timezone": "Africa/Johannesburg",
+          "endDate": "2027-07-04"
+        },
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/",
+        "reviewId": "rev_f7d3dd088de1",
+        "notes": [
+          "Read \"24 June 2027\" as 2027-06-24",
+          "Read \"4 July 2027\" as 2027-07-04"
+        ]
+      },
+      {
+        "index": 3,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": true,
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 4,
+        "field": "description",
+        "status": "accepted",
+        "value": "Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 5,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://www.hermanusfynarts.co.za",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 6,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "arts",
+            "culinary",
+            "festival",
+            "music"
+          ],
+          "unmappedTags": [
+            "literature",
+            "performance"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "literature",
+      "performance"
+    ],
+    "record": {
+      "id": "evt_f745e29a2d25",
+      "type": "event",
+      "version": 1,
+      "name": "Hermanus FynArts Festival 2027",
+      "town": "Hermanus",
+      "whenText": "Thursday, 24 June 2027 to Sunday, 4 July 2027 (local time, Africa/Johannesburg)",
+      "tags": [
+        "arts",
+        "culinary",
+        "festival",
+        "music"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Created evt_f745e29a2d25 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [
+    "Read \"24 June 2027\" as 2027-06-24",
+    "Read \"4 July 2027\" as 2027-07-04"
+  ],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_f745e29a2d25"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: literature, performance. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "literature"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "result": {
+    "id": "evt_88f80e76734d",
+    "type": "event",
+    "version": 1,
+    "name": "Southern Right Whale Season in Hermanus",
+    "town": "Hermanus",
+    "whenText": "June to December each year (7 months) (local time, Africa/Johannesburg). Dates not yet confirmed.",
+    "tags": [
+      "nature",
+      "whale-watching",
+      "wildlife"
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue",
+      "official website or booking link"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [
+      "temporal"
+    ],
+    "matchReasons": [],
+    "data": {
+      "name": "Southern Right Whale Season in Hermanus",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "seasonal",
+        "startMonth": 6,
+        "endMonth": 12,
+        "timezone": "Africa/Johannesburg"
+      },
+      "datesConfirmed": false,
+      "description": "Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.",
+      "tags": [
+        "nature",
+        "whale-watching",
+        "wildlife"
+      ],
+      "unmappedTags": []
+    },
+    "provenance": {
+      "name": {
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "viewing Southern Right whales from Hermanus is world-renowned",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.829Z"
+      },
+      "town": {
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "The beautiful seaside town Hermanus is situated in Walker Bay on the South Coast of the Western Cape",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.829Z"
+      },
+      "region": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "country": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "temporal": {
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "The best time for whale watching in Hermanus South Africa is from June to December when large numbers of Southern Right Whales congregate here for mating.",
+        "status": "provisional",
+        "observedAt": "2026-12-03T19:44:57.829Z"
+      },
+      "datesConfirmed": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.829Z"
+      },
+      "description": {
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "tier": 2,
+        "tierBasis": "source-registry",
+        "excerpt": "Several different whale species can be seen in the area all year, but viewing Southern Right whales from Hermanus is world-renowned. The best time for whale watching in Hermanus South Africa is from June to December when large numbers of Southern Right Whales congregate here for mating.",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.829Z"
+      },
+      "tags": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.829Z"
+      }
+    },
+    "conflicts": [
+      {
+        "field": "temporal",
+        "currentValue": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 12,
+          "timezone": "Africa/Johannesburg"
+        },
+        "otherValue": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 11,
+          "timezone": "Africa/Johannesburg"
+        },
+        "otherSource": "https://www.whalehermanus.com/",
+        "otherTier": 3,
+        "excerpt": "(the Whale season is early June to late November)"
+      }
+    ],
+    "pendingChanges": [],
+    "fieldsNotYetResearched": [
+      "address",
+      "officialUrl",
+      "bookingUrl",
+      "venue",
+      "ticketPrice",
+      "status",
+      "whatToExpect"
+    ],
+    "updatedAt": "2026-12-03T19:44:57.829Z"
+  },
+  "summary": "event evt_88f80e76734d \"Southern Right Whale Season in Hermanus\", version 1. Not decision-ready: venue; official website or booking link; temporal unreviewed; temporal conflict.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "submit_findings",
+      "why": "Add missing fields with evidence: address, officialUrl, bookingUrl, venue, ticketPrice, status, whatToExpect",
+      "args": {
+        "recordType": "event",
+        "recordId": "evt_88f80e76734d"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_record"
+  }
+}

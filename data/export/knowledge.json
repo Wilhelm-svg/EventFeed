@@ -1,0 +1,133 @@
+[
+  {
+    "id": "kp_cedc37437be5",
+    "slug": "checking-which-edition-a-page-describes",
+    "version": 1,
+    "status": "active",
+    "data": {
+      "slug": "checking-which-edition-a-page-describes",
+      "name": "Checking which edition an event page describes",
+      "description": "Event pages and URLs often carry a different year from the content. Read the dates in the text, compare them with the snapshot date, and only submit dated claims for the edition the page actually describes.",
+      "categories": [
+        "dates-and-times",
+        "conflict-resolution"
+      ],
+      "steps": [
+        "Ignore the year in the URL or menu title; find the sentence with the actual date (use find= the month name) and read its year.",
+        "Compare that date with the snapshot's fetchedAt. If it is in the past, the page describes a finished edition.",
+        "For a finished edition, submit an annual recurring temporal with datesConfirmed=false, and say in whatToExpect which edition the page shows and that the next date is not yet published.",
+        "For pages in another language (e.g. Afrikaans 'Augustus'), quote the original words as the excerpt and send the value in a form the platform parses, then check the returned whenText. If parsing is uncertain, quote an English source for the date instead.",
+        "Re-check these records near the event month; the organiser usually updates the same URL."
+      ],
+      "limitations": [
+        "Can't tell the next edition's date until the organiser publishes it.",
+        "Pages that mix several years' content need careful reading; the find= matches show only short context."
+      ],
+      "evidence": [
+        {
+          "snapshotId": "snp_0a867922ba870253",
+          "excerpt": "This year the Rotary Club of Hermanus’s annual Christmas Carols will be on Tuesday, 16 December 2025",
+          "supports": "A page at a URL ending hermanus-carols-2026 still describes the 2025 edition"
+        },
+        {
+          "snapshotId": "snp_266c316cee78ec1c",
+          "excerpt": "5-10 AUGUSTUS 2026",
+          "supports": "Afrikaans date on an official festival page"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-03T19:53:38.220Z"
+  },
+  {
+    "id": "kp_seed1",
+    "slug": "official-sources-first",
+    "version": 1,
+    "status": "active",
+    "data": {
+      "slug": "official-sources-first",
+      "name": "Prefer official sources over listing sites",
+      "description": "Which sources to trust for event and property facts, and why listing sites are only for corroboration.",
+      "categories": [
+        "source-discovery",
+        "conflict-resolution"
+      ],
+      "steps": [
+        "Search for the organiser's or property's own website first, then the official tourism body, and only then listing sites.",
+        "Check that the domain still belongs to the organiser: a festival's old domain can be taken over by unrelated content.",
+        "Use listing sites only to corroborate. In the prototype, two listing sites showed out-of-date market hours (08:00-12:00) while the official site said 09:00-14:00.",
+        "Submit the official source even when a listing site is easier to read; the platform ranks evidence by source tier."
+      ],
+      "limitations": [
+        "Some small events have no official site; then a tourism body page is the best available source."
+      ],
+      "evidence": []
+    },
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "id": "kp_seed2",
+    "slug": "quoting-evidence-excerpts",
+    "version": 1,
+    "status": "active",
+    "data": {
+      "slug": "quoting-evidence-excerpts",
+      "name": "Quoting excerpts that pass the evidence check",
+      "description": "How to pick an excerpt so submit_findings accepts it: exact words from the fetched page, short and specific.",
+      "categories": [
+        "extraction"
+      ],
+      "steps": [
+        "Call fetch_source with find=\"<words you expect>\" to see the exact wording on the page.",
+        "Copy a short exact phrase (5-15 words) that contains the fact itself, such as the dates or the price.",
+        "Case, curly quotes, dashes and extra spaces are ignored by the check, but words and numbers must match exactly.",
+        "Do not paraphrase, translate or combine phrases from different parts of the page into one excerpt."
+      ],
+      "limitations": [
+        "Pages that need JavaScript may have no readable text; fetch_source then returns SOURCE_EMPTY.",
+        "PDF documents cannot be used as evidence yet."
+      ],
+      "evidence": []
+    },
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "id": "kp_66d901604d00",
+    "slug": "submitting-recurring-markets-and-annual-events",
+    "version": 1,
+    "status": "active",
+    "data": {
+      "slug": "submitting-recurring-markets-and-annual-events",
+      "name": "Submitting recurring markets and annual events",
+      "description": "How to submit weekly markets, parkruns and annual festivals as recurring events, what to do when only past editions are published, and which patterns the temporal field cannot hold yet.",
+      "categories": [
+        "dates-and-times"
+      ],
+      "steps": [
+        "Weekly events (markets, parkruns): send temporal {\"type\":\"recurring\",\"frequency\":\"weekly\",\"daysOfWeek\":[\"saturday\"],\"startTime\":...,\"endTime\":...} with times exactly as written on the page (e.g. \"9h00\", \"13h00\", \"08:00\"). The platform normalises \"9h00\" to 09:00; check the returned whenText.",
+        "Quote the one sentence that contains both the day and the times as the temporal excerpt, so a reviewer can check everything in one place.",
+        "Annual festivals whose next edition has no published date: send {\"type\":\"recurring\",\"frequency\":\"annual\",\"months\":[8],\"typicalDates\":\"...\"} plus datesConfirmed=false, quoting wording such as 'held around National Women's day in August'.",
+        "If the organiser page only shows a past edition (compare its dates with the snapshot fetchedAt), do not submit those dates as the next edition. Use the annual pattern and mention the last known date in typicalDates or whatToExpect.",
+        "Monthly patterns ('first Saturday of every month') are rejected: recurring only accepts frequency weekly or annual. Do not force them into weekly or annual; leave the event out and report the gap.",
+        "Always dryRun first: temporal problems come back per claim with code TEMPORAL_INVALID, and the whole new record is refused if temporal is rejected (CORE_FIELDS_MISSING)."
+      ],
+      "limitations": [
+        "No way yet to represent monthly or nth-weekday recurrence, so monthly markets cannot be stored.",
+        "Weekly markets that say 'weather permitting' have no structured field for that; put it in whatToExpect.",
+        "Exception dates (e.g. no market on Christmas Day) cannot be expressed."
+      ],
+      "evidence": [
+        {
+          "snapshotId": "snp_07574fb0a9186c74",
+          "excerpt": "Meander through the Onrus Market on the first Saturday of every month at the De Wet Hall from 9h00-12h00.",
+          "supports": "Example of a monthly pattern that the recurring temporal type rejected"
+        },
+        {
+          "snapshotId": "snp_07574fb0a9186c74",
+          "excerpt": "Saturdays are busy market days with the Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village which is open from 9h00- 13h00",
+          "supports": "Weekly market with 9h00 style times, accepted and normalised"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-03T19:53:05.305Z"
+  }
+]

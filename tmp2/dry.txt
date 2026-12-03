@@ -1,0 +1,48 @@
+=== car Dry run, nothing saved. Would have: Created evt_7c1c7d202934 (v1): 8 accepted, 1 provisional (live, awaiting review).
+  name: accepted   "Hermanus Carols (Rotary Club of Hermanus Christmas Carols)"
+  town: accepted   "Hermanus"
+  venue: accepted   "Attie Bishop Field, next to the Hermanus Sports Club"
+  officialUrl: accepted   "https://rotaryhermanus.co.za/hermanus-carols-2026"
+  description: accepted   "The Rotary Club of Hermanus's annual open-air Christmas carols evening: picnic under the stars, Father Christmas and kids' fun activities, live performers, a Nativity play and carols, closing with the 'Hermanus Wave' singing of Silent Night. Proceeds benefit early childhood development projects."
+  temporal: provisional   {"type":"recurring","frequency":"annual","timezone":"Africa/Johannesburg","months":[12],"typicalDates":"mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00)"}
+  datesConfirmed: accepted   false
+  whatToExpect: accepted   "The organiser page (URL says 2026) still describes the 2025 edition; 2026 date not yet published there. Bring a picnic, blankets or chairs; no paper song sheets or candles; a tent covers the stage in bad weather."
+  tags: accepted   {"tags":["family-friendly","music","outdoors"],"unmappedTags":["charity","christmas"]}
+unmapped ["charity","christmas"] when: Every year in December. mid-December, before Christmas (2025 edition: Tuesday 16 December, gates 18:00) (local time, Africa/Johannesburg). Dates not yet confirmed. warn []
+=== hpf Dry run, nothing saved. Would have: Created evt_5e4eb15d3f5e (v1): 6 accepted, 1 provisional (live, awaiting review).
+  name: accepted   "Hermanuspietersfontein Food and Wine Market (Boeremark)"
+  town: accepted   "Hermanus"
+  venue: accepted   "Hemel-en-Aarde Village"
+  description: accepted   "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus."
+  temporal: provisional   {"type":"recurring","frequency":"weekly","timezone":"Africa/Johannesburg","daysOfWeek":["saturday"],"startTime":"09:00","endTime":"13:00"}
+  whatToExpect: accepted   "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending."
+  tags: accepted   {"tags":["culinary","market","wine"],"unmappedTags":[]}
+unmapped [] when: Every Saturday, 09:00–13:00 (local time, Africa/Johannesburg) warn []
+=== pr Dry run, nothing saved. Would have: Created evt_3e797d70ad6b (v1): 8 accepted, 2 provisional (live, awaiting review).
+  name: accepted   "Hermanus parkrun"
+  town: accepted   "Hermanus"
+  venue: accepted   "Forest Adventures, Hemel-en-Aarde Valley"
+  address: accepted   "Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus"
+  officialUrl: accepted   "http://www.parkrun.co.za/hermanus"
+  description: accepted   "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly."
+  temporal: provisional   {"type":"recurring","frequency":"weekly","timezone":"Africa/Johannesburg","daysOfWeek":["saturday"],"startTime":"08:00"}
+  ticketPrice: provisional   {"amountMinor":0,"currency":"NONE","qualifier":"exact"}
+  whatToExpect: accepted   "Runs rain or shine; you set your own pace."
+  tags: accepted   {"tags":["family-friendly","outdoors","pet-friendly"],"unmappedTags":["parkrun","running"]}
+unmapped ["parkrun","running"] when: Every Saturday, 08:00 (local time, Africa/Johannesburg) warn []
+=== onr A new event needs accepted claims for name, town, temporal. Missing or rejected: temporal. Nothing was saved.
+{
+ "code": "CORE_FIELDS_MISSING",
+ "message": "A new event needs accepted claims for name, town, temporal. Missing or rejected: temporal. Nothing was saved.",
+ "problems": [
+  "temporal: recurring needs frequency \"weekly\" or \"annual\""
+ ],
+ "suggestions": []
+}
+  name: accepted   "Onrus Market"
+  town: accepted   "Onrus"
+  venue: accepted   "De Wet Hall"
+  description: accepted   "A monthly market held on the first Saturday morning of every month at the De Wet Hall in Onrus, next to Hermanus."
+  temporal: rejected TEMPORAL_INVALID temporal: recurring needs frequency "weekly" or "annual" undefined
+  tags: accepted   {"tags":["market"],"unmappedTags":[]}
+unmapped undefined when: undefined warn []

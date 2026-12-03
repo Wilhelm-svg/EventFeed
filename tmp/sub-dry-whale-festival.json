@@ -1,0 +1,146 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": null,
+    "recordId": "evt_98b17353b70e",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Hermanus Whale Festival",
+        "tier": 3,
+        "source": "https://www.whalehermanus.com/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 3,
+        "source": "https://www.whalehermanus.com/"
+      },
+      {
+        "index": 2,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            9,
+            10
+          ],
+          "typicalDates": "late September or early October"
+        },
+        "tier": 3,
+        "source": "https://www.whalehermanus.com/",
+        "reviewId": "rev_8eae34715c76"
+      },
+      {
+        "index": 3,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": false
+      },
+      {
+        "index": 4,
+        "field": "description",
+        "status": "accepted",
+        "value": "Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.",
+        "tier": 3,
+        "source": "https://www.whalehermanus.com/"
+      },
+      {
+        "index": 5,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "arts",
+            "family-friendly",
+            "festival",
+            "music",
+            "whale-watching"
+          ],
+          "unmappedTags": [
+            "crafts",
+            "kiddies"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue",
+      "official website or booking link",
+      "dates from an official or tourism-body source"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "crafts",
+      "kiddies"
+    ],
+    "record": {
+      "id": "evt_98b17353b70e",
+      "type": "event",
+      "version": 1,
+      "name": "Hermanus Whale Festival",
+      "town": "Hermanus",
+      "whenText": "Every year in September, October. late September or early October (local time, Africa/Johannesburg). Dates not yet confirmed.",
+      "tags": [
+        "arts",
+        "family-friendly",
+        "festival",
+        "music",
+        "whale-watching"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue",
+        "official website or booking link",
+        "dates from an official or tourism-body source"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Dry run, nothing saved. Would have: Created evt_98b17353b70e (v1): 5 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_98b17353b70e"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: crafts, kiddies. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "crafts"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

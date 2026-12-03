@@ -1,0 +1,140 @@
+{
+  "ok": true,
+  "result": {
+    "id": "evt_463847337a63",
+    "type": "event",
+    "version": 1,
+    "name": "FynArts Select: Masters and Makers 2026",
+    "town": "Hermanus",
+    "whenText": "Friday, 20 November 2026 to Sunday, 22 November 2026 (local time, Africa/Johannesburg)",
+    "tags": [
+      "arts",
+      "culinary"
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "matchReasons": [],
+    "data": {
+      "name": "FynArts Select: Masters and Makers 2026",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "dated",
+        "startDate": "2026-11-20",
+        "timezone": "Africa/Johannesburg",
+        "endDate": "2026-11-22"
+      },
+      "datesConfirmed": true,
+      "description": "A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.",
+      "officialUrl": "https://www.hermanusfynarts.co.za",
+      "tags": [
+        "arts",
+        "culinary"
+      ],
+      "unmappedTags": [
+        "performance"
+      ]
+    },
+    "provenance": {
+      "name": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Select: Masters and Makers: 20 – 22 November 2026",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      },
+      "town": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "all set against the beauty of Hermanus from 20 - 22 November 2026",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      },
+      "region": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "country": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "temporal": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "FynArts Select: Masters and Makers: 20 – 22 November 2026",
+        "status": "provisional",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      },
+      "datesConfirmed": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      },
+      "description": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Experience a carefully curated selection of what makes FynArts special - exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences, all set against the beauty of Hermanus from 20 - 22 November 2026",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      },
+      "officialUrl": {
+        "source": "https://www.hermanusfynarts.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      },
+      "tags": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.804Z"
+      }
+    },
+    "conflicts": [],
+    "pendingChanges": [],
+    "fieldsNotYetResearched": [
+      "address",
+      "bookingUrl",
+      "venue",
+      "ticketPrice",
+      "status",
+      "whatToExpect"
+    ],
+    "updatedAt": "2026-12-03T19:44:57.804Z"
+  },
+  "summary": "event evt_463847337a63 \"FynArts Select: Masters and Makers 2026\", version 1. Not decision-ready: venue; temporal unreviewed.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "submit_findings",
+      "why": "Add missing fields with evidence: address, bookingUrl, venue, ticketPrice, status, whatToExpect",
+      "args": {
+        "recordType": "event",
+        "recordId": "evt_463847337a63"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_record"
+  }
+}

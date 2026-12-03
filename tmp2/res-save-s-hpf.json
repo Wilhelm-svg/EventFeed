@@ -1,0 +1,137 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_f31ee20d80e0",
+    "recordId": "evt_e2eafda92a04",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 2,
+        "field": "venue",
+        "status": "accepted",
+        "value": "Hemel-en-Aarde Village",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 3,
+        "field": "description",
+        "status": "accepted",
+        "value": "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus.",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 4,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "timezone": "Africa/Johannesburg",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "09:00",
+          "endTime": "13:00"
+        },
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "reviewId": "rev_fc2905272f9e"
+      },
+      {
+        "index": 5,
+        "field": "whatToExpect",
+        "status": "accepted",
+        "value": "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending.",
+        "tier": 1,
+        "source": "https://www.hpf1855.com/"
+      },
+      {
+        "index": 6,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "culinary",
+            "market",
+            "wine"
+          ],
+          "unmappedTags": []
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "whether the dates are confirmed",
+      "official website or booking link"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [],
+    "record": {
+      "id": "evt_e2eafda92a04",
+      "type": "event",
+      "version": 1,
+      "name": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+      "town": "Hermanus",
+      "whenText": "Every Saturday, 09:00–13:00 (local time, Africa/Johannesburg)",
+      "tags": [
+        "culinary",
+        "market",
+        "wine"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "whether the dates are confirmed",
+        "official website or booking link"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Created evt_e2eafda92a04 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_e2eafda92a04"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

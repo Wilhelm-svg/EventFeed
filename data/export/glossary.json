@@ -1,0 +1,463 @@
+[
+  {
+    "term": "adventure",
+    "label": "Adventure",
+    "definition": "Physically active or thrill-seeking activities.",
+    "domain": "interest",
+    "synonyms": [
+      "adrenaline",
+      "extreme"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "arts",
+    "label": "Arts",
+    "definition": "Visual, performing or literary arts.",
+    "domain": "interest",
+    "synonyms": [
+      "art",
+      "exhibition",
+      "theatre",
+      "theater",
+      "literature",
+      "performance"
+    ],
+    "version": 3,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-12-03T19:53:05.176Z"
+  },
+  {
+    "term": "concert",
+    "label": "Concert",
+    "definition": "A scheduled live music performance.",
+    "domain": "interest",
+    "synonyms": [
+      "gig",
+      "recital"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "culinary",
+    "label": "Culinary",
+    "definition": "Food is a main part of the experience.",
+    "domain": "interest",
+    "synonyms": [
+      "food",
+      "gastronomy",
+      "food and wine",
+      "foodie"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "cultural",
+    "label": "Cultural",
+    "definition": "Heritage, history, traditions or local culture.",
+    "domain": "interest",
+    "synonyms": [
+      "culture",
+      "heritage",
+      "history"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "family-friendly",
+    "label": "Family-friendly",
+    "definition": "Suitable for and welcoming to children and families.",
+    "domain": "interest",
+    "synonyms": [
+      "kid friendly",
+      "kids friendly",
+      "child friendly",
+      "children welcome",
+      "families",
+      "kiddies"
+    ],
+    "version": 2,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-12-03T19:53:05.144Z"
+  },
+  {
+    "term": "festival",
+    "label": "Festival",
+    "definition": "A multi-part public celebration, usually over one or more days.",
+    "domain": "interest",
+    "synonyms": [
+      "festivals",
+      "fest"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "market",
+    "label": "Market",
+    "definition": "A gathering of stalls selling produce, crafts or goods.",
+    "domain": "interest",
+    "synonyms": [
+      "markets",
+      "craft market",
+      "farmers market"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "music",
+    "label": "Music",
+    "definition": "Live or recorded music is a main part of the experience.",
+    "domain": "interest",
+    "synonyms": [
+      "live music"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "nature",
+    "label": "Nature",
+    "definition": "Landscapes, plants, reserves and natural scenery.",
+    "domain": "interest",
+    "synonyms": [
+      "scenery",
+      "fynbos"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "outdoors",
+    "label": "Outdoors",
+    "definition": "Activities that take place outside.",
+    "domain": "interest",
+    "synonyms": [
+      "outdoor",
+      "open air",
+      "open-air"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "pet-friendly",
+    "label": "Pet-friendly",
+    "definition": "Pets, usually dogs, are welcome.",
+    "domain": "interest",
+    "synonyms": [
+      "dog friendly",
+      "pets welcome",
+      "pets allowed"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "sport",
+    "label": "Sport",
+    "definition": "Spectator sport or sporting events.",
+    "domain": "interest",
+    "synonyms": [
+      "sports",
+      "match",
+      "rugby",
+      "cricket"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "whale-watching",
+    "label": "Whale watching",
+    "definition": "Seeing whales from shore or by boat.",
+    "domain": "interest",
+    "synonyms": [
+      "whales",
+      "whale spotting"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "wildlife",
+    "label": "Wildlife",
+    "definition": "Seeing wild animals, birds or marine life in their natural habitat.",
+    "domain": "interest",
+    "synonyms": [
+      "animals",
+      "wildlife viewing"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "wine",
+    "label": "Wine",
+    "definition": "Wine tasting, wineries or wine-focused experiences.",
+    "domain": "interest",
+    "synonyms": [
+      "wine tasting",
+      "winery",
+      "wineries"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "all-inclusive",
+    "label": "All inclusive",
+    "definition": "Meals plus drinks and usually activities are included.",
+    "domain": "meal-plan",
+    "synonyms": [
+      "ai",
+      "fully inclusive"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "breakfast",
+    "label": "Breakfast included",
+    "definition": "Breakfast is included.",
+    "domain": "meal-plan",
+    "synonyms": [
+      "b&b",
+      "bb",
+      "bed and breakfast",
+      "breakfast included"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "full-board",
+    "label": "Full board",
+    "definition": "Breakfast, lunch and dinner are included.",
+    "domain": "meal-plan",
+    "synonyms": [
+      "fb",
+      "all meals"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "half-board",
+    "label": "Half board",
+    "definition": "Breakfast and dinner are included.",
+    "domain": "meal-plan",
+    "synonyms": [
+      "hb",
+      "dbb",
+      "dinner bed and breakfast"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "room-only",
+    "label": "Room only",
+    "definition": "No meals included.",
+    "domain": "meal-plan",
+    "synonyms": [
+      "ro",
+      "no meals"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "bed-and-breakfast",
+    "label": "Bed and breakfast",
+    "definition": "A small hosted property where breakfast is the main meal offered.",
+    "domain": "property-type",
+    "synonyms": [
+      "b&b",
+      "bnb",
+      "b and b"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "camp",
+    "label": "Camp",
+    "definition": "Tented or semi-permanent accommodation.",
+    "domain": "property-type",
+    "synonyms": [
+      "tented camp",
+      "glamping"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "guesthouse",
+    "label": "Guesthouse",
+    "definition": "A small hosted property with a few rooms.",
+    "domain": "property-type",
+    "synonyms": [
+      "guest house"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "hotel",
+    "label": "Hotel",
+    "definition": "A serviced property with rooms and a front desk.",
+    "domain": "property-type",
+    "synonyms": [
+      "boutique hotel"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "lodge",
+    "label": "Lodge",
+    "definition": "A hosted property in a natural setting, often with meals and activities.",
+    "domain": "property-type",
+    "synonyms": [
+      "game lodge",
+      "safari lodge"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "self-catering",
+    "label": "Self-catering",
+    "definition": "Accommodation where guests prepare their own meals.",
+    "domain": "property-type",
+    "synonyms": [
+      "self catering",
+      "holiday home",
+      "cottage"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "villa",
+    "label": "Villa",
+    "definition": "A private house rented as a whole.",
+    "domain": "property-type",
+    "synonyms": [
+      "private villa",
+      "exclusive use house"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "per-person-night",
+    "label": "Per person per night",
+    "definition": "The amount is for one person for one night.",
+    "domain": "rate-basis",
+    "synonyms": [
+      "pp",
+      "per person",
+      "pppn",
+      "pp sharing",
+      "per person sharing",
+      "pps",
+      "per person per night"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "per-room-night",
+    "label": "Per room per night",
+    "definition": "The amount is for one room for one night, regardless of occupants within its capacity.",
+    "domain": "rate-basis",
+    "synonyms": [
+      "per room",
+      "per room per night",
+      "prpn",
+      "per unit per night"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  },
+  {
+    "term": "per-stay",
+    "label": "Per stay",
+    "definition": "The amount covers the whole stay.",
+    "domain": "rate-basis",
+    "synonyms": [
+      "total",
+      "per stay",
+      "package"
+    ],
+    "version": 1,
+    "status": "active",
+    "replacedBy": null,
+    "updatedAt": "2026-11-22T17:04:38.235Z"
+  }
+]

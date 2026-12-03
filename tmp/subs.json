@@ -1,0 +1,56 @@
+[
+ {"label":"fynarts-festival","idempotencyKey":"ovb-fynarts-festival-2027-1","recordType":"event","claims":[
+  {"field":"name","value":"Hermanus FynArts Festival 2027","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Festival: 24 June 2027 – 4 July 2027"}},
+  {"field":"town","value":"Hermanus","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Over ten inspiring days in June, Hermanus becomes a meeting place for music, art, performance, literature and cuisine"}},
+  {"field":"temporal","value":{"type":"dated","startDate":"24 June 2027","endDate":"4 July 2027"},"evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Festival: 24 June 2027 – 4 July 2027"}},
+  {"field":"datesConfirmed","value":true,"evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026 FynArts Old Harbour Sunset Concert: 6 March 2027 FynArts Festival: 24 June 2027 – 4 July 2027"}},
+  {"field":"description","value":"Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Over ten inspiring days in June, Hermanus becomes a meeting place for music, art, performance, literature and cuisine - bringing together celebrated artists, emerging talent and audiences who appreciate the extraordinary."}},
+  {"field":"officialUrl","value":"https://www.hermanusfynarts.co.za/","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa"}},
+  {"field":"tags","value":["arts","music","festival","culinary","literature","performance"]}
+ ]},
+ {"label":"fynarts-sunset-concert","idempotencyKey":"ovb-fynarts-sunset-2027-1","recordType":"event","claims":[
+  {"field":"name","value":"FynArts Old Harbour Sunset Concert 2027","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Old Harbour Sunset Concert: 6 March 2027"}},
+  {"field":"town","value":"Hermanus","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Hermanus Fynarts runs activities throughout the year in support of education, training and development programme in the greater Hermanus area"}},
+  {"field":"temporal","value":{"type":"dated","startDate":"6 March 2027"},"evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Old Harbour Sunset Concert: 6 March 2027"}},
+  {"field":"datesConfirmed","value":true,"evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026 FynArts Old Harbour Sunset Concert: 6 March 2027"}},
+  {"field":"venue","value":"Old Harbour","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Old Harbour Sunset Concert: 6 March 2027"}},
+  {"field":"officialUrl","value":"https://www.hermanusfynarts.co.za/","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa"}},
+  {"field":"tags","value":["music","concert","outdoors","sunset"]}
+ ]},
+ {"label":"fynarts-select","idempotencyKey":"ovb-fynarts-select-2026-1","recordType":"event","claims":[
+  {"field":"name","value":"FynArts Select: Masters and Makers 2026","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Select: Masters and Makers: 20 – 22 November 2026"}},
+  {"field":"town","value":"Hermanus","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"all set against the beauty of Hermanus from 20 - 22 November 2026"}},
+  {"field":"temporal","value":{"type":"dated","startDate":"20 November 2026","endDate":"22 November 2026"},"evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"FynArts Select: Masters and Makers: 20 – 22 November 2026"}},
+  {"field":"datesConfirmed","value":true,"evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Save the Dates: FynArts Select: Masters and Makers: 20 – 22 November 2026"}},
+  {"field":"description","value":"A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Experience a carefully curated selection of what makes FynArts special - exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences, all set against the beauty of Hermanus from 20 - 22 November 2026"}},
+  {"field":"officialUrl","value":"https://www.hermanusfynarts.co.za/","evidence":{"snapshotId":"snp_eb087dd37579f140","excerpt":"Hermanus Fynarts Festival | fynarts festival 2026 | Hermanus, Western Cape, South Africa"}},
+  {"field":"tags","value":["arts","culinary","performance"]}
+ ]},
+ {"label":"country-market","idempotencyKey":"ovb-country-market-1","recordType":"event","claims":[
+  {"field":"name","value":"Hermanus Country Market","evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"Welcome to Hermanus Country Market Open every Saturday from 9am to 2pm"}},
+  {"field":"town","value":"Hermanus","evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"You will find us at the Hermanus Cricket Club"}},
+  {"field":"temporal","value":{"type":"recurring","frequency":"weekly","daysOfWeek":["saturday"],"startTime":"9am","endTime":"2pm"},"evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"We are open every Saturday, year round, from 9am to 2pm."}},
+  {"field":"datesConfirmed","value":true,"evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"We are open every Saturday, year round, from 9am to 2pm."}},
+  {"field":"venue","value":"Hermanus Cricket Club","evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"You will find us at the Hermanus Cricket Club at the corner of Fairways Avenue & Jose Burman Drive, next to the Generations School."}},
+  {"field":"address","value":"Corner of Fairways Avenue & Jose Burman Drive, Hermanus","evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"You will find us at the Hermanus Cricket Club at the corner of Fairways Avenue & Jose Burman Drive, next to the Generations School."}},
+  {"field":"description","value":"Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.","evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"Enjoy great music, gourmet treats, fresh flowers, lush plants, and stunning artisanal creations in a bustling, open-air setting"}},
+  {"field":"officialUrl","value":"https://hermanuscountrymarket.co.za/","evidence":{"snapshotId":"snp_f21b01a097f04206","excerpt":"Hermanus Country Market - Hand-made | Home-made | Local"}},
+  {"field":"tags","value":["market","Pet-friendly","Family-friendly","Music","culinary","handmade","artisan"]}
+ ]},
+ {"label":"whale-season","idempotencyKey":"ovb-whale-season-1","recordType":"event","claims":[
+  {"field":"name","value":"Southern Right Whale Season in Hermanus","evidence":{"snapshotId":"snp_27f579174b1a355a","excerpt":"viewing Southern Right whales from Hermanus is world-renowned"}},
+  {"field":"town","value":"Hermanus","evidence":{"snapshotId":"snp_27f579174b1a355a","excerpt":"The beautiful seaside town Hermanus is situated in Walker Bay on the South Coast of the Western Cape"}},
+  {"field":"temporal","value":{"type":"seasonal","startMonth":"June","endMonth":"December"},"evidence":{"snapshotId":"snp_27f579174b1a355a","excerpt":"The best time for whale watching in Hermanus South Africa is from June to December when large numbers of Southern Right Whales congregate here for mating."}},
+  {"field":"datesConfirmed","value":false},
+  {"field":"description","value":"Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.","evidence":{"snapshotId":"snp_27f579174b1a355a","excerpt":"Several different whale species can be seen in the area all year, but viewing Southern Right whales from Hermanus is world-renowned. The best time for whale watching in Hermanus South Africa is from June to December when large numbers of Southern Right Whales congregate here for mating."}},
+  {"field":"tags","value":["whale-watching","wildlife","nature","whales"]}
+ ]},
+ {"label":"whale-festival","idempotencyKey":"ovb-whale-festival-1","recordType":"event","claims":[
+  {"field":"name","value":"Hermanus Whale Festival","evidence":{"snapshotId":"snp_52b90952bde3d627","excerpt":"Hermanus Whale Festival"}},
+  {"field":"town","value":"Hermanus","evidence":{"snapshotId":"snp_52b90952bde3d627","excerpt":"every year during late Sept/early Oct, Hermanus hosts it"}},
+  {"field":"temporal","value":{"type":"recurring","frequency":"annual","months":[9,10],"typicalDates":"late September or early October"},"evidence":{"snapshotId":"snp_52b90952bde3d627","excerpt":"every year during late Sept/early Oct, Hermanus hosts it"}},
+  {"field":"datesConfirmed","value":false},
+  {"field":"description","value":"Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.","evidence":{"snapshotId":"snp_52b90952bde3d627","excerpt":"with all manner of Arts & Crafts markets, large stages for music bands and DJs, kiddies arena, Eco-marquees showcasing the diverse marine creatures, all sorts of cuisine and food stalls, drama, theatre groups and stage show performances"}},
+  {"field":"tags","value":["festival","whale-watching","music","arts","family-friendly","crafts","kiddies","theatre"]}
+ ]}
+]

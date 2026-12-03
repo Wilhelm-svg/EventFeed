@@ -1,0 +1,2 @@
+502
+{"ok":false,"result":null,"summary":"http://www.parkrun.co.za/hermanus returned HTTP 403. Use another source, or check the URL.","warnings":[],"error":{"code":"SOURCE_HTTP_ERROR","message":"http://www.parkrun.co.za/hermanus returned HTTP 403. Use another source, or check the URL.","problems":[],"suggestions":[]},"nextActions":[],"meta":{"apiVersion":"1.0","glossaryVersion":1,"tool":"fetch_source"}}

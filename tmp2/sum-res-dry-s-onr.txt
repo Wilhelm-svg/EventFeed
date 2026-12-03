@@ -1,0 +1,9 @@
+HTTP 400 A new event needs accepted claims for name, town, temporal. Missing or rejected: temporal. Nothing was saved.
+warnings: []
+error: {"code":"CORE_FIELDS_MISSING","message":"A new event needs accepted claims for name, town, temporal. Missing or rejected: temporal. Nothing was saved.","problems":["temporal: recurring needs frequency \"weekly\" or \"annual\""],"suggestions":[]}
+  name: accepted   "Onrus Market"
+  town: accepted   "Onrus"
+  venue: accepted   "De Wet Hall"
+  description: accepted   "A monthly market held on the first Saturday morning of every month at the De Wet Hall in Onrus, next to Hermanus."
+  temporal: rejected TEMPORAL_INVALID temporal: recurring needs frequency "weekly" or "annual" ""
+  tags: accepted   {"tags":["market"],"unmappedTags":[]}

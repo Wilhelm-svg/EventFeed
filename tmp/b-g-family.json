@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "result": {
+    "matches": [
+      {
+        "term": "family-friendly",
+        "label": "Family-friendly",
+        "domain": "interest",
+        "definition": "Suitable for and welcoming to children and families.",
+        "synonyms": [
+          "kid friendly",
+          "kids friendly",
+          "child friendly",
+          "children welcome",
+          "families"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null,
+        "resolvedVia": "term"
+      }
+    ]
+  },
+  "summary": "\"family-friendly\" → family-friendly (interest, via term).",
+  "warnings": [],
+  "nextActions": [],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "lookup_glossary"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": null,
+    "recordId": "evt_6b3974b4cd2a",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Kalfiefees Hermanus Kunstefees",
+        "tier": 1,
+        "source": "https://kalfiefees-hermanus.co.za/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 1,
+        "source": "https://kalfiefees-hermanus.co.za/"
+      },
+      {
+        "index": 2,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://kalfiefees-hermanus.co.za",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 3,
+        "field": "description",
+        "status": "accepted",
+        "value": "A mostly Afrikaans arts festival in Hermanus with drama, comedy, music, dance, children's theatre, book talks, art and lifestyle; festival-goers can enjoy local cuisine and buy the work of local crafters.",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 4,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            8
+          ],
+          "typicalDates": "around National Women's Day (9 August)"
+        },
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "reviewId": "rev_be1c991ac02d"
+      },
+      {
+        "index": 5,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": false
+      },
+      {
+        "index": 6,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "arts",
+            "culinary",
+            "family-friendly",
+            "festival",
+            "music"
+          ],
+          "unmappedTags": [
+            "afrikaans"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "afrikaans"
+    ],
+    "record": {
+      "id": "evt_6b3974b4cd2a",
+      "type": "event",
+      "version": 1,
+      "name": "Kalfiefees Hermanus Kunstefees",
+      "town": "Hermanus",
+      "whenText": "Every year in August. around National Women's Day (9 August) (local time, Africa/Johannesburg). Dates not yet confirmed.",
+      "tags": [
+        "arts",
+        "culinary",
+        "family-friendly",
+        "festival",
+        "music"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Dry run, nothing saved. Would have: Created evt_6b3974b4cd2a (v1): 6 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_6b3974b4cd2a"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: afrikaans. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "afrikaans"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

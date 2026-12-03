@@ -1,0 +1,9 @@
+[
+ {"label":"r-festival","method":"GET","path":"/api/records/evt_f745e29a2d25","max":3000},
+ {"label":"r-sunset","method":"GET","path":"/api/records/evt_976384d4e542","max":400},
+ {"label":"r-select","method":"GET","path":"/api/records/evt_463847337a63","max":400},
+ {"label":"r-market","method":"GET","path":"/api/records/evt_b4d8d95350d8","max":400},
+ {"label":"r-season","method":"GET","path":"/api/records/evt_88f80e76734d","max":400},
+ {"label":"r-wfest","method":"GET","path":"/api/records/evt_10091eabcc49","max":400},
+ {"label":"mywork","method":"GET","path":"/api/me/work","max":1200}
+]

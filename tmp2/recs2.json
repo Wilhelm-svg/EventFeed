@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "result": {
+    "query": {
+      "location": "Stanford",
+      "type": "all",
+      "dateRange": null,
+      "interests": []
+    },
+    "total": 0,
+    "results": [],
+    "nextCursor": null,
+    "explanation": "Nothing is stored for \"Stanford\" yet. Places with records: none."
+  },
+  "summary": "0 record(s) in Stanford.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "search_records",
+      "why": "Widen the search",
+      "args": {
+        "location": "Hermanus"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "search_records"
+  }
+}

@@ -1,0 +1,63 @@
+== fynarts-festival HTTP 201 ok=true :: Dry run, nothing saved. Would have: Created evt_bee2d9799e86 (v1): 6 accepted, 1 provisional (live, awaiting review).
+recordId=evt_bee2d9799e86 keys=submissionId,recordId,recordVersion,created,mergedInto,claims,decisionReady,missingInformation,unreviewedFields,openConflicts,unmappedTags,record
+  {"index":0,"field":"name","status":"accepted","value":"Hermanus FynArts Festival 2027","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":1,"field":"town","status":"accepted","value":"Hermanus","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":2,"field":"temporal","status":"provisional","value":{"type":"dated","startDate":"2027-06-24","timezone":"Africa/Johannesburg","endDate":"2027-07-04"},"tier":1,"source":"https://www.hermanusfynarts.co.za/","reviewId":"rev_bbe0e3bb698f","notes":["Read \"24 June 2027\" as 2027-06-24","Read \"4 July 2027\" as 2027-07-04"]}
+  {"index":3,"field":"datesConfirmed","status":"accepted","value":true,"tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":4,"field":"description","status":"accepted","value":"Ten-day festival in June where Hermanus becomes a meeting place for music, art, performance, literature and cuisine, bringing together celebrated artists, emerging talent and audiences.","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":5,"field":"officialUrl","status":"accepted","value":"https://www.hermanusfynarts.co.za","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":6,"field":"tags","status":"accepted","value":{"tags":["arts","culinary","festival","music"],"unmappedTags":["literature","performance"]}}
+  unmappedTags=["literature","performance"]
+  warnings=["Read \"24 June 2027\" as 2027-06-24","Read \"4 July 2027\" as 2027-07-04"]
+== fynarts-sunset-concert HTTP 201 ok=true :: Dry run, nothing saved. Would have: Created evt_35f8783797e9 (v1): 6 accepted, 1 provisional (live, awaiting review).
+recordId=evt_35f8783797e9 keys=submissionId,recordId,recordVersion,created,mergedInto,claims,decisionReady,missingInformation,unreviewedFields,openConflicts,unmappedTags,record
+  {"index":0,"field":"name","status":"accepted","value":"FynArts Old Harbour Sunset Concert 2027","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":1,"field":"town","status":"accepted","value":"Hermanus","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":2,"field":"temporal","status":"provisional","value":{"type":"dated","startDate":"2027-03-06","timezone":"Africa/Johannesburg"},"tier":1,"source":"https://www.hermanusfynarts.co.za/","reviewId":"rev_9e5a0b6d1f58","notes":["Read \"6 March 2027\" as 2027-03-06"]}
+  {"index":3,"field":"datesConfirmed","status":"accepted","value":true,"tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":4,"field":"venue","status":"accepted","value":"Old Harbour","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":5,"field":"officialUrl","status":"accepted","value":"https://www.hermanusfynarts.co.za","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":6,"field":"tags","status":"accepted","value":{"tags":["concert","music","outdoors"],"unmappedTags":["sunset"]}}
+  unmappedTags=["sunset"]
+  warnings=["Read \"6 March 2027\" as 2027-03-06"]
+== fynarts-select HTTP 201 ok=true :: Dry run, nothing saved. Would have: Created evt_9664a2965242 (v1): 6 accepted, 1 provisional (live, awaiting review).
+recordId=evt_9664a2965242 keys=submissionId,recordId,recordVersion,created,mergedInto,claims,decisionReady,missingInformation,unreviewedFields,openConflicts,unmappedTags,record
+  {"index":0,"field":"name","status":"accepted","value":"FynArts Select: Masters and Makers 2026","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":1,"field":"town","status":"accepted","value":"Hermanus","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":2,"field":"temporal","status":"provisional","value":{"type":"dated","startDate":"2026-11-20","timezone":"Africa/Johannesburg","endDate":"2026-11-22"},"tier":1,"source":"https://www.hermanusfynarts.co.za/","reviewId":"rev_8f9bacdc2b46","notes":["Read \"20 November 2026\" as 2026-11-20","Read \"22 November 2026\" as 2026-11-22"]}
+  {"index":3,"field":"datesConfirmed","status":"accepted","value":true,"tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":4,"field":"description","status":"accepted","value":"A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":5,"field":"officialUrl","status":"accepted","value":"https://www.hermanusfynarts.co.za","tier":1,"source":"https://www.hermanusfynarts.co.za/"}
+  {"index":6,"field":"tags","status":"accepted","value":{"tags":["arts","culinary"],"unmappedTags":["performance"]}}
+  unmappedTags=["performance"]
+  warnings=["Read \"20 November 2026\" as 2026-11-20","Read \"22 November 2026\" as 2026-11-22"]
+== country-market HTTP 201 ok=true :: Dry run, nothing saved. Would have: Created evt_bd0d2e6bdf71 (v1): 8 accepted, 1 provisional (live, awaiting review).
+recordId=evt_bd0d2e6bdf71 keys=submissionId,recordId,recordVersion,created,mergedInto,claims,decisionReady,missingInformation,unreviewedFields,openConflicts,unmappedTags,record
+  {"index":0,"field":"name","status":"accepted","value":"Hermanus Country Market","tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":1,"field":"town","status":"accepted","value":"Hermanus","tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":2,"field":"temporal","status":"provisional","value":{"type":"recurring","frequency":"weekly","timezone":"Africa/Johannesburg","daysOfWeek":["saturday"],"startTime":"09:00","endTime":"14:00"},"tier":1,"source":"https://hermanuscountrymarket.co.za/","reviewId":"rev_30c720d1b16e"}
+  {"index":3,"field":"datesConfirmed","status":"accepted","value":true,"tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":4,"field":"venue","status":"accepted","value":"Hermanus Cricket Club","tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":5,"field":"address","status":"accepted","value":"Corner of Fairways Avenue & Jose Burman Drive, Hermanus","tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":6,"field":"description","status":"accepted","value":"Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.","tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":7,"field":"officialUrl","status":"accepted","value":"https://hermanuscountrymarket.co.za","tier":1,"source":"https://hermanuscountrymarket.co.za/"}
+  {"index":8,"field":"tags","status":"accepted","value":{"tags":["culinary","family-friendly","market","music","pet-friendly"],"unmappedTags":["artisan","handmade"]}}
+  unmappedTags=["artisan","handmade"]
+== whale-season HTTP 201 ok=true :: Dry run, nothing saved. Would have: Created evt_43802593fc6e (v1): 5 accepted, 1 provisional (live, awaiting review).
+recordId=evt_43802593fc6e keys=submissionId,recordId,recordVersion,created,mergedInto,claims,decisionReady,missingInformation,unreviewedFields,openConflicts,unmappedTags,record
+  {"index":0,"field":"name","status":"accepted","value":"Southern Right Whale Season in Hermanus","tier":2,"source":"https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/"}
+  {"index":1,"field":"town","status":"accepted","value":"Hermanus","tier":2,"source":"https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/"}
+  {"index":2,"field":"temporal","status":"provisional","value":{"type":"seasonal","startMonth":6,"endMonth":12,"timezone":"Africa/Johannesburg"},"tier":2,"source":"https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/","reviewId":"rev_97b71d103e18"}
+  {"index":3,"field":"datesConfirmed","status":"accepted","value":false}
+  {"index":4,"field":"description","status":"accepted","value":"Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.","tier":2,"source":"https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/"}
+  {"index":5,"field":"tags","status":"accepted","value":{"tags":["nature","whale-watching","wildlife"],"unmappedTags":[]}}
+  unmappedTags=[]
+== whale-festival HTTP 201 ok=true :: Dry run, nothing saved. Would have: Created evt_98b17353b70e (v1): 5 accepted, 1 provisional (live, awaiting review).
+recordId=evt_98b17353b70e keys=submissionId,recordId,recordVersion,created,mergedInto,claims,decisionReady,missingInformation,unreviewedFields,openConflicts,unmappedTags,record
+  {"index":0,"field":"name","status":"accepted","value":"Hermanus Whale Festival","tier":3,"source":"https://www.whalehermanus.com/"}
+  {"index":1,"field":"town","status":"accepted","value":"Hermanus","tier":3,"source":"https://www.whalehermanus.com/"}
+  {"index":2,"field":"temporal","status":"provisional","value":{"type":"recurring","frequency":"annual","timezone":"Africa/Johannesburg","months":[9,10],"typicalDates":"late September or early October"},"tier":3,"source":"https://www.whalehermanus.com/","reviewId":"rev_8eae34715c76"}
+  {"index":3,"field":"datesConfirmed","status":"accepted","value":false}
+  {"index":4,"field":"description","status":"accepted","value":"Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.","tier":3,"source":"https://www.whalehermanus.com/"}
+  {"index":5,"field":"tags","status":"accepted","value":{"tags":["arts","family-friendly","festival","music","whale-watching"],"unmappedTags":["crafts","kiddies"]}}
+  unmappedTags=["crafts","kiddies"]

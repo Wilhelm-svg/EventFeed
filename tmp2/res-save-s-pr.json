@@ -1,0 +1,178 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_17774f7a63ac",
+    "recordId": "evt_b2b8bd14c7e0",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Hermanus parkrun",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 2,
+        "field": "venue",
+        "status": "accepted",
+        "value": "Forest Adventures, Hemel-en-Aarde Valley",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 3,
+        "field": "address",
+        "status": "accepted",
+        "value": "Forest Adventures, Camphill Rd, Hemel & Aarde Valley, Hermanus",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 4,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "http://www.parkrun.co.za/hermanus",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 5,
+        "field": "description",
+        "status": "accepted",
+        "value": "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly.",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 6,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "weekly",
+          "timezone": "Africa/Johannesburg",
+          "daysOfWeek": [
+            "saturday"
+          ],
+          "startTime": "08:00"
+        },
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "reviewId": "rev_f99ac0d4ad65"
+      },
+      {
+        "index": 7,
+        "field": "ticketPrice",
+        "status": "provisional",
+        "value": {
+          "amountMinor": 0,
+          "currency": "NONE",
+          "qualifier": "exact"
+        },
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+        "reviewId": "rev_2964a9fe207b"
+      },
+      {
+        "index": 8,
+        "field": "whatToExpect",
+        "status": "accepted",
+        "value": "Runs rain or shine; you set your own pace.",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/"
+      },
+      {
+        "index": 9,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "family-friendly",
+            "outdoors",
+            "pet-friendly"
+          ],
+          "unmappedTags": [
+            "parkrun",
+            "running"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "whether the dates are confirmed"
+    ],
+    "unreviewedFields": [
+      "temporal",
+      "ticketPrice"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "parkrun",
+      "running"
+    ],
+    "record": {
+      "id": "evt_b2b8bd14c7e0",
+      "type": "event",
+      "version": 1,
+      "name": "Hermanus parkrun",
+      "town": "Hermanus",
+      "whenText": "Every Saturday, 08:00 (local time, Africa/Johannesburg)",
+      "tags": [
+        "family-friendly",
+        "outdoors",
+        "pet-friendly"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "whether the dates are confirmed"
+      ],
+      "unreviewedFields": [
+        "temporal",
+        "ticketPrice"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Created evt_b2b8bd14c7e0 (v1): 8 accepted, 2 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_b2b8bd14c7e0"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: parkrun, running. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "parkrun"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

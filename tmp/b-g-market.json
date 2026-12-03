@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "result": {
+    "matches": [
+      {
+        "term": "market",
+        "label": "Market",
+        "domain": "interest",
+        "definition": "A gathering of stalls selling produce, crafts or goods.",
+        "synonyms": [
+          "markets",
+          "craft market",
+          "farmers market"
+        ],
+        "version": 1,
+        "status": "active",
+        "replacedBy": null,
+        "resolvedVia": "term"
+      }
+    ]
+  },
+  "summary": "\"market\" → market (interest, via term).",
+  "warnings": [],
+  "nextActions": [],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "lookup_glossary"
+  }
+}

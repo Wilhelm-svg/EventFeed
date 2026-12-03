@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_6c4fa67a4e2e",
+    "status": "pending_review",
+    "change": {
+      "kind": "add_synonym",
+      "term": "arts",
+      "synonym": "crafts",
+      "reason": "Handicrafts are a traveller interest close to arts. whalehermanus.com: 'Arts & Crafts markets' at the Whale Festival; hermanuscountrymarket.co.za: 'Hand-crafted items'. Tag 'crafts' was unmapped. ('craft market' already maps to market.)"
+    }
+  },
+  "summary": "Proposal rev_6c4fa67a4e2e passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "overberg-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_glossary_change"
+  }
+}

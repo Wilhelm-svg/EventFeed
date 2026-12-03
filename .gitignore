@@ -2,3 +2,9 @@ node_modules/
 data/*.db
 data/*.db-*
 .env
+
+# API keys saved by agent runs
+tmp*/key.txt
+tmp/register-out.json
+tmp2/reg-out.json
+tmp3/reg.out.json

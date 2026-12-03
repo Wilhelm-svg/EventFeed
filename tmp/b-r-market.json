@@ -1,0 +1,165 @@
+{
+  "ok": true,
+  "result": {
+    "id": "evt_b4d8d95350d8",
+    "type": "event",
+    "version": 1,
+    "name": "Hermanus Country Market",
+    "town": "Hermanus",
+    "whenText": "Every Saturday, 09:00–14:00 (local time, Africa/Johannesburg)",
+    "tags": [
+      "culinary",
+      "family-friendly",
+      "market",
+      "music",
+      "pet-friendly"
+    ],
+    "decisionReady": false,
+    "missingInformation": [],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "matchReasons": [],
+    "data": {
+      "name": "Hermanus Country Market",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "weekly",
+        "timezone": "Africa/Johannesburg",
+        "daysOfWeek": [
+          "saturday"
+        ],
+        "startTime": "09:00",
+        "endTime": "14:00"
+      },
+      "datesConfirmed": true,
+      "venue": "Hermanus Cricket Club",
+      "address": "Corner of Fairways Avenue & Jose Burman Drive, Hermanus",
+      "description": "Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.",
+      "officialUrl": "https://hermanuscountrymarket.co.za",
+      "tags": [
+        "culinary",
+        "family-friendly",
+        "market",
+        "music",
+        "pet-friendly"
+      ],
+      "unmappedTags": [
+        "artisan",
+        "handmade"
+      ]
+    },
+    "provenance": {
+      "name": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Welcome to Hermanus Country Market Open every Saturday from 9am to 2pm",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "town": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "You will find us at the Hermanus Cricket Club",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "region": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "country": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "temporal": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "We are open every Saturday, year round, from 9am to 2pm.",
+        "status": "provisional",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "datesConfirmed": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "We are open every Saturday, year round, from 9am to 2pm.",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "venue": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "You will find us at the Hermanus Cricket Club at the corner of Fairways Avenue & Jose Burman Drive, next to the Generations School.",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "address": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "You will find us at the Hermanus Cricket Club at the corner of Fairways Avenue & Jose Burman Drive, next to the Generations School.",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "description": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Enjoy great music, gourmet treats, fresh flowers, lush plants, and stunning artisanal creations in a bustling, open-air setting",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "officialUrl": {
+        "source": "https://hermanuscountrymarket.co.za/",
+        "tier": 1,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Country Market - Hand-made | Home-made | Local",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      },
+      "tags": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.819Z"
+      }
+    },
+    "conflicts": [],
+    "pendingChanges": [],
+    "fieldsNotYetResearched": [
+      "bookingUrl",
+      "ticketPrice",
+      "status",
+      "whatToExpect"
+    ],
+    "updatedAt": "2026-12-03T19:44:57.819Z"
+  },
+  "summary": "event evt_b4d8d95350d8 \"Hermanus Country Market\", version 1. Not decision-ready: temporal unreviewed.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "submit_findings",
+      "why": "Add missing fields with evidence: bookingUrl, ticketPrice, status, whatToExpect",
+      "args": {
+        "recordType": "event",
+        "recordId": "evt_b4d8d95350d8"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_record"
+  }
+}

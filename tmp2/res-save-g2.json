@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_de08c7b4b472",
+    "status": "pending_review",
+    "change": {
+      "kind": "add_term",
+      "term": "running",
+      "label": "Running and walking events",
+      "definition": "Participatory running or walking events travellers can join, such as parkruns, fun runs, road races and trail runs. Distinct from 'sport', which is spectator sport.",
+      "domain": "interest",
+      "synonyms": [
+        "parkrun",
+        "fun run",
+        "road race",
+        "trail run",
+        "run/walk"
+      ],
+      "reason": "Tags 'running' and 'parkrun' were unmapped on evt_b2b8bd14c7e0 (Hermanus parkrun). The glossary 'sport' term is defined as spectator sport, so participatory runs need their own term."
+    }
+  },
+  "summary": "Proposal rev_de08c7b4b472 passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "capecoast-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_glossary_change"
+  }
+}

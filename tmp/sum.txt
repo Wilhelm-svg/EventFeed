@@ -1,0 +1,2 @@
+0 record(s) in Hermanus.
+query,total,results,nextCursor,explanation

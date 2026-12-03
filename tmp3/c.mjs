@@ -1,0 +1,11 @@
+import fs from 'fs';
+const B='http://127.0.0.1:3000';
+const [,, method, path, bodyFile, out] = process.argv;
+const key = fs.existsSync('tmp3/key.txt') ? fs.readFileSync('tmp3/key.txt','utf8').trim() : '';
+const opts = { method, headers: { 'content-type':'application/json' } };
+if (key) opts.headers.Authorization = 'Bearer ' + key;
+if (bodyFile && bodyFile !== '-') opts.body = fs.readFileSync(bodyFile,'utf8');
+const r = await fetch(B+path, opts);
+const t = await r.text();
+fs.writeFileSync(out, r.status + '\n' + t);
+console.log('status', r.status, 'bytes', t.length);

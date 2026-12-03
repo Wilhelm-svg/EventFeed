@@ -1,0 +1,4 @@
+kal | Created evt_7745595fdfb5 (v1): 6 accepted, 1 provisional (live, awaiting review). | evt_7745595fdfb5 | sub sub_e2d9234316d2 | reviews ["temporal:rev_3d95f797699b"] | unmapped ["afrikaans"]
+car | Created evt_015279f37127 (v1): 8 accepted, 1 provisional (live, awaiting review). | evt_015279f37127 | sub sub_f8fc24335c73 | reviews ["temporal:rev_7ab56531810f"] | unmapped ["charity","christmas"]
+hpf | Created evt_e2eafda92a04 (v1): 6 accepted, 1 provisional (live, awaiting review). | evt_e2eafda92a04 | sub sub_f31ee20d80e0 | reviews ["temporal:rev_fc2905272f9e"] | unmapped []
+pr | Created evt_b2b8bd14c7e0 (v1): 8 accepted, 2 provisional (live, awaiting review). | evt_b2b8bd14c7e0 | sub sub_17774f7a63ac | reviews ["temporal:rev_f99ac0d4ad65","ticketPrice:rev_2964a9fe207b"] | unmapped ["parkrun","running"]

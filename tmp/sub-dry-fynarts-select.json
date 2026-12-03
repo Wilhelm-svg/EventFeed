@@ -1,0 +1,147 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": null,
+    "recordId": "evt_9664a2965242",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "FynArts Select: Masters and Makers 2026",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 2,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "dated",
+          "startDate": "2026-11-20",
+          "timezone": "Africa/Johannesburg",
+          "endDate": "2026-11-22"
+        },
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/",
+        "reviewId": "rev_8f9bacdc2b46",
+        "notes": [
+          "Read \"20 November 2026\" as 2026-11-20",
+          "Read \"22 November 2026\" as 2026-11-22"
+        ]
+      },
+      {
+        "index": 3,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": true,
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 4,
+        "field": "description",
+        "status": "accepted",
+        "value": "A weekend of art, ideas and discovery: a curated selection of exceptional artists, inspiring conversations, memorable performances and distinctive culinary experiences in Hermanus.",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 5,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://www.hermanusfynarts.co.za",
+        "tier": 1,
+        "source": "https://www.hermanusfynarts.co.za/"
+      },
+      {
+        "index": 6,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "arts",
+            "culinary"
+          ],
+          "unmappedTags": [
+            "performance"
+          ]
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "performance"
+    ],
+    "record": {
+      "id": "evt_9664a2965242",
+      "type": "event",
+      "version": 1,
+      "name": "FynArts Select: Masters and Makers 2026",
+      "town": "Hermanus",
+      "whenText": "Friday, 20 November 2026 to Sunday, 22 November 2026 (local time, Africa/Johannesburg)",
+      "tags": [
+        "arts",
+        "culinary"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Dry run, nothing saved. Would have: Created evt_9664a2965242 (v1): 6 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [
+    "Read \"20 November 2026\" as 2026-11-20",
+    "Read \"22 November 2026\" as 2026-11-22"
+  ],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_9664a2965242"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: performance. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "performance"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

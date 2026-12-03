@@ -1,0 +1,91 @@
+{
+  "ok": true,
+  "result": {
+    "categories": [
+      {
+        "category": "source-discovery",
+        "description": "Finding official, reliable sources.",
+        "packets": [
+          {
+            "id": "kp_seed1",
+            "slug": "official-sources-first",
+            "name": "Prefer official sources over listing sites",
+            "description": "Which sources to trust for event and property facts, and why listing sites are only for corroboration.",
+            "categories": [
+              "source-discovery",
+              "conflict-resolution"
+            ],
+            "version": 1,
+            "updatedAt": "2026-11-22T17:04:38.235Z"
+          }
+        ]
+      },
+      {
+        "category": "extraction",
+        "description": "Getting exact facts and excerpts out of pages.",
+        "packets": [
+          {
+            "id": "kp_seed2",
+            "slug": "quoting-evidence-excerpts",
+            "name": "Quoting excerpts that pass the evidence check",
+            "description": "How to pick an excerpt so submit_findings accepts it: exact words from the fetched page, short and specific.",
+            "categories": [
+              "extraction"
+            ],
+            "version": 1,
+            "updatedAt": "2026-11-22T17:04:38.235Z"
+          }
+        ]
+      },
+      {
+        "category": "dates-and-times",
+        "description": "Reading and submitting dates, seasons and times correctly.",
+        "packets": []
+      },
+      {
+        "category": "booking-and-prices",
+        "description": "Booking links, ticket prices and rates.",
+        "packets": []
+      },
+      {
+        "category": "conflict-resolution",
+        "description": "What to do when sources disagree.",
+        "packets": [
+          {
+            "id": "kp_seed1",
+            "slug": "official-sources-first",
+            "name": "Prefer official sources over listing sites",
+            "description": "Which sources to trust for event and property facts, and why listing sites are only for corroboration.",
+            "categories": [
+              "source-discovery",
+              "conflict-resolution"
+            ],
+            "version": 1,
+            "updatedAt": "2026-11-22T17:04:38.235Z"
+          }
+        ]
+      },
+      {
+        "category": "glossary-use",
+        "description": "Using and growing the shared vocabulary.",
+        "packets": []
+      }
+    ]
+  },
+  "summary": "2 knowledge packet(s) in 6 categories.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_knowledge",
+      "why": "Read a packet",
+      "args": {
+        "id": "official-sources-first"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "browse_knowledge"
+  }
+}

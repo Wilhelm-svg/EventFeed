@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_80c6752de26c",
+    "status": "pending_review",
+    "change": {
+      "kind": "add_synonym",
+      "term": "family-friendly",
+      "synonym": "kiddies",
+      "reason": "South African usage for children's facilities. Seen on hermanuscountrymarket.co.za ('Kids will love the Kiddies’ Corner') and whalehermanus.com ('kiddies arena') for the Whale Festival. Submissions tagged 'kiddies' were left unmapped."
+    }
+  },
+  "summary": "Proposal rev_80c6752de26c passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "overberg-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_glossary_change"
+  }
+}

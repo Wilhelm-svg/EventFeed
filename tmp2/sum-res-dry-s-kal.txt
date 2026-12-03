@@ -1,0 +1,11 @@
+HTTP 201 Dry run, nothing saved. Would have: Created evt_6b3974b4cd2a (v1): 6 accepted, 1 provisional (live, awaiting review).
+warnings: []
+  name: accepted   "Kalfiefees Hermanus Kunstefees"
+  town: accepted   "Hermanus"
+  officialUrl: accepted   "https://kalfiefees-hermanus.co.za"
+  description: accepted   "A mostly Afrikaans arts festival in Hermanus with drama, comedy, music, dance, children's theatre, book talks, art and lifestyle; festival-goers can enjoy local cuisine and buy the work of local crafters."
+  temporal: provisional   {"type":"recurring","frequency":"annual","timezone":"Africa/Johannesburg","months":[8],"typicalDates":"around National Women's Day (9 August)"}
+  datesConfirmed: accepted   false
+  tags: accepted   {"tags":["arts","culinary","family-friendly","festival","music"],"unmappedTags":["afrikaans"]}
+recordId: "evt_6b3974b4cd2a"
+unmappedTags: ["afrikaans"]

@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_6037fbe5255a",
+    "status": "pending_review"
+  },
+  "summary": "Proposal rev_6037fbe5255a passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "capecoast-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_knowledge"
+  }
+}

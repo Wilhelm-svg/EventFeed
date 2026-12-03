@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "result": {
+    "checksPassed": true
+  },
+  "summary": "Dry run: the packet passes all automatic checks. Nothing was saved.",
+  "warnings": [],
+  "nextActions": [],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_knowledge"
+  }
+}

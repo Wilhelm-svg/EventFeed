@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "result": {
+    "id": "evt_10091eabcc49",
+    "type": "event",
+    "version": 1,
+    "name": "Hermanus Whale Festival",
+    "town": "Hermanus",
+    "whenText": "Every year in September, October. late September or early October (local time, Africa/Johannesburg). Dates not yet confirmed.",
+    "tags": [
+      "arts",
+      "family-friendly",
+      "festival",
+      "music",
+      "whale-watching"
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue",
+      "official website or booking link",
+      "dates from an official or tourism-body source"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "matchReasons": [],
+    "data": {
+      "name": "Hermanus Whale Festival",
+      "town": "Hermanus",
+      "region": "Western Cape",
+      "country": "South Africa",
+      "temporal": {
+        "type": "recurring",
+        "frequency": "annual",
+        "timezone": "Africa/Johannesburg",
+        "months": [
+          9,
+          10
+        ],
+        "typicalDates": "late September or early October"
+      },
+      "datesConfirmed": false,
+      "description": "Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.",
+      "tags": [
+        "arts",
+        "family-friendly",
+        "festival",
+        "music",
+        "whale-watching"
+      ],
+      "unmappedTags": [
+        "crafts",
+        "kiddies"
+      ]
+    },
+    "provenance": {
+      "name": {
+        "source": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "Hermanus Whale Festival",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.850Z"
+      },
+      "town": {
+        "source": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "every year during late Sept/early Oct, Hermanus hosts it",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.850Z"
+      },
+      "region": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "country": {
+        "derivedFrom": "town",
+        "note": "Filled in by the platform from its place list for the town."
+      },
+      "temporal": {
+        "source": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "every year during late Sept/early Oct, Hermanus hosts it",
+        "status": "provisional",
+        "observedAt": "2026-12-03T19:44:57.850Z"
+      },
+      "datesConfirmed": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.850Z"
+      },
+      "description": {
+        "source": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "with all manner of Arts & Crafts markets, large stages for music bands and DJs, kiddies arena, Eco-marquees showcasing the diverse marine creatures, all sorts of cuisine and food stalls, drama, theatre groups and stage show performances",
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.850Z"
+      },
+      "tags": {
+        "source": null,
+        "tier": 4,
+        "tierBasis": "none",
+        "excerpt": null,
+        "status": "accepted",
+        "observedAt": "2026-12-03T19:44:57.850Z"
+      }
+    },
+    "conflicts": [],
+    "pendingChanges": [],
+    "fieldsNotYetResearched": [
+      "address",
+      "officialUrl",
+      "bookingUrl",
+      "venue",
+      "ticketPrice",
+      "status",
+      "whatToExpect"
+    ],
+    "updatedAt": "2026-12-03T19:44:57.850Z"
+  },
+  "summary": "event evt_10091eabcc49 \"Hermanus Whale Festival\", version 1. Not decision-ready: venue; official website or booking link; dates from an official or tourism-body source; temporal unreviewed.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "submit_findings",
+      "why": "Add missing fields with evidence: address, officialUrl, bookingUrl, venue, ticketPrice, status, whatToExpect",
+      "args": {
+        "recordType": "event",
+        "recordId": "evt_10091eabcc49"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_record"
+  }
+}

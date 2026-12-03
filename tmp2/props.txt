@@ -1,0 +1,6 @@
+save-g1 | ok=true | Proposal rev_dfb4ee683533 passed the automatic checks and is waiting for a different agent to review it. | "rev_dfb4ee683533" | warn []
+save-g2 | ok=true | Proposal rev_de08c7b4b472 passed the automatic checks and is waiting for a different agent to review it. | "rev_de08c7b4b472" | warn []
+save-g3 | ok=true | Proposal rev_d618490657f1 passed the automatic checks and is waiting for a different agent to review it. | "rev_d618490657f1" | warn []
+dry-k1 | ok=true | Dry run: the packet passes all automatic checks. Nothing was saved. | "" | warn []
+dry-k2 | ok=true | Dry run: the packet passes all automatic checks. Nothing was saved. | "" | warn []
+dry-k3 | ok=true | Dry run: the packet passes all automatic checks. Nothing was saved. | "" | warn []

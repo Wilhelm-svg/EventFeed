@@ -1,0 +1,13 @@
+{
+  "idempotencyKey": "ccp-hpf-boeremark-1",
+  "recordType": "event",
+  "claims": [
+    {"field": "name", "value": "Hermanuspietersfontein Food and Wine Market (Boeremark)", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Hermanuspietersfontein Food and Wine Market", "sourceKind": "tourism-body"}},
+    {"field": "town", "value": "Hermanus", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village", "sourceKind": "tourism-body"}},
+    {"field": "venue", "value": "Hemel-en-Aarde Village", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village", "sourceKind": "tourism-body"}},
+    {"field": "description", "value": "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus.", "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Saturdays are busy market days with the Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village", "sourceKind": "tourism-body"}},
+    {"field": "temporal", "value": {"type": "recurring", "frequency": "weekly", "daysOfWeek": ["saturday"], "startTime": "9h00", "endTime": "13h00"}, "evidence": {"snapshotId": "snp_07574fb0a9186c74", "excerpt": "Saturdays are busy market days with the Hermanuspietersfontein Boeremark in the Hemel-en-Aarde village which is open from 9h00- 13h00", "sourceKind": "tourism-body"}},
+    {"field": "whatToExpect", "value": "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending.", "evidence": {"snapshotId": "snp_2461dd3d19ab8f10", "excerpt": "17 Village Lane, The Village, Hemel en Aarde, Hermanus", "sourceKind": "official"}},
+    {"field": "tags", "value": ["farmers market", "food", "wine"]}
+  ]
+}

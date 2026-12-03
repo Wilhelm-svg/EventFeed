@@ -1,0 +1,2 @@
+200
+{"ok":true,"result":{"matches":[],"suggestions":[{"term":"festival","label":"Festival","domain":"interest","definition":"A multi-part public celebration, usually over one or more days.","synonyms":["festivals","fest"],"version":1,"status":"active","replacedBy":null}]},"summary":"\"festive\" is not in the glossary. Close terms: festival.","warnings":[],"nextActions":[{"tool":"propose_glossary_change","why":"Add it if no existing term fits","args":{"change":{"kind":"add_synonym","term":"festival"}}}],"meta":{"apiVersion":"1.0","glossaryVersion":1,"tool":"lookup_glossary"}}

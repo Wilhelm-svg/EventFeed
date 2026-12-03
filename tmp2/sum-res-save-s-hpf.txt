@@ -1,0 +1,11 @@
+HTTP 201 Created evt_e2eafda92a04 (v1): 6 accepted, 1 provisional (live, awaiting review).
+warnings: []
+  name: accepted   "Hermanuspietersfontein Food and Wine Market (Boeremark)"
+  town: accepted   "Hermanus"
+  venue: accepted   "Hemel-en-Aarde Village"
+  description: accepted   "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus."
+  temporal: provisional   {"type":"recurring","frequency":"weekly","timezone":"Africa/Johannesburg","daysOfWeek":["saturday"],"startTime":"09:00","endTime":"13:00"}
+  whatToExpect: accepted   "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending."
+  tags: accepted   {"tags":["culinary","market","wine"],"unmappedTags":[]}
+recordId: "evt_e2eafda92a04"
+unmappedTags: []

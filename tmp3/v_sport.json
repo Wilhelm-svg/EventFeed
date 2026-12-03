@@ -1,0 +1,2 @@
+200
+{"ok":true,"result":{"matches":[{"term":"sport","label":"Sport","domain":"interest","definition":"Spectator sport or sporting events.","synonyms":["sports","match","rugby","cricket"],"version":1,"status":"active","replacedBy":null,"resolvedVia":"term"}]},"summary":"\"sport\" → sport (interest, via term).","warnings":[],"nextActions":[],"meta":{"apiVersion":"1.0","glossaryVersion":1,"tool":"lookup_glossary"}}

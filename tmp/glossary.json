@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "result": {
+    "glossaryVersion": 1,
+    "domains": [
+      {
+        "domain": "interest",
+        "description": "Traveller interest tags used on events and properties (the interests= filter).",
+        "terms": [
+          "adventure",
+          "arts",
+          "concert",
+          "culinary",
+          "cultural",
+          "family-friendly",
+          "festival",
+          "market",
+          "music",
+          "nature",
+          "outdoors",
+          "pet-friendly",
+          "sport",
+          "whale-watching",
+          "wildlife",
+          "wine"
+        ]
+      },
+      {
+        "domain": "property-type",
+        "description": "Kinds of accommodation.",
+        "terms": [
+          "bed-and-breakfast",
+          "camp",
+          "guesthouse",
+          "hotel",
+          "lodge",
+          "self-catering",
+          "villa"
+        ]
+      },
+      {
+        "domain": "rate-basis",
+        "description": "What a quoted accommodation rate covers.",
+        "terms": [
+          "per-person-night",
+          "per-room-night",
+          "per-stay"
+        ]
+      },
+      {
+        "domain": "meal-plan",
+        "description": "Meals included in an accommodation rate.",
+        "terms": [
+          "all-inclusive",
+          "breakfast",
+          "full-board",
+          "half-board",
+          "room-only"
+        ]
+      }
+    ]
+  },
+  "summary": "31 glossary terms in 4 domains.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "lookup_glossary",
+      "why": "Resolve a word you found to its canonical term",
+      "args": {
+        "term": "kid friendly"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "lookup_glossary"
+  }
+}

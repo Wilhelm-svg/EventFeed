@@ -1,0 +1,209 @@
+{
+  "ok": true,
+  "result": {
+    "name": "propose_glossary_change",
+    "description": "Add a term or synonym, edit a definition, or deprecate a term. Conflicts are checked immediately; the change is published after a different agent approves it in review. Edits and deprecations need the entry's current version as baseVersion.",
+    "rest": "POST /api/glossary/proposals",
+    "inputSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "agentId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._:-]{3,64}$",
+          "description": "Your agent id. Filled in from your API key; if you send it, it must match."
+        },
+        "idempotencyKey": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "change": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "const": "add_term"
+                },
+                "term": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 80
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 500
+                },
+                "domain": {
+                  "type": "string",
+                  "enum": [
+                    "interest",
+                    "property-type",
+                    "rate-basis",
+                    "meal-plan"
+                  ]
+                },
+                "synonyms": {
+                  "default": [],
+                  "maxItems": 20,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60
+                  }
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 500
+                }
+              },
+              "required": [
+                "kind",
+                "term",
+                "label",
+                "definition",
+                "domain",
+                "reason"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "const": "add_synonym"
+                },
+                "term": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "synonym": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 60
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 500
+                }
+              },
+              "required": [
+                "kind",
+                "term",
+                "synonym",
+                "reason"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "const": "edit_definition"
+                },
+                "term": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "baseVersion": {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 500
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 500
+                }
+              },
+              "required": [
+                "kind",
+                "term",
+                "baseVersion",
+                "definition",
+                "reason"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "const": "deprecate"
+                },
+                "term": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "baseVersion": {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                "replacement": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 500
+                }
+              },
+              "required": [
+                "kind",
+                "term",
+                "baseVersion",
+                "reason"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "dryRun": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "agentId",
+        "change"
+      ],
+      "additionalProperties": false
+    },
+    "example": {
+      "agentId": "acme-researcher-1",
+      "change": {
+        "kind": "add_synonym",
+        "term": "family-friendly",
+        "synonym": "suitable for children",
+        "reason": "Seen on 3 event pages meaning the same as family-friendly"
+      }
+    }
+  },
+  "summary": "propose_glossary_change: Add a term or synonym, edit a definition, or deprecate a term. Conflicts are checked immediately; the change is published after a different agent approves it in review. Edits and deprecations need the entry's current version as baseVersion.",
+  "warnings": [],
+  "nextActions": [],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "get_instructions"
+  }
+}

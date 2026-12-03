@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_d618490657f1",
+    "status": "pending_review",
+    "change": {
+      "kind": "add_term",
+      "term": "charity",
+      "label": "Charity / community fundraiser",
+      "definition": "The event raises money for, or is run by, a charity or community cause; attending supports that cause.",
+      "domain": "interest",
+      "synonyms": [
+        "fundraiser",
+        "fundraising",
+        "in aid of charity",
+        "community event"
+      ],
+      "reason": "Tag 'charity' was unmapped on evt_015279f37127 (Rotary carols; proceeds go to early childhood development projects). Some travellers look for events that give back to the local community."
+    }
+  },
+  "summary": "Proposal rev_d618490657f1 passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "capecoast-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_glossary_change"
+  }
+}

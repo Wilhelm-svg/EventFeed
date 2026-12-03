@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_cc6caf9fa834",
+    "recordId": "evt_88f80e76734d",
+    "recordVersion": 1,
+    "created": true,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "name",
+        "status": "accepted",
+        "value": "Southern Right Whale Season in Hermanus",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/"
+      },
+      {
+        "index": 1,
+        "field": "town",
+        "status": "accepted",
+        "value": "Hermanus",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/"
+      },
+      {
+        "index": 2,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 12,
+          "timezone": "Africa/Johannesburg"
+        },
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/",
+        "reviewId": "rev_8ce96cb3a7a6"
+      },
+      {
+        "index": 3,
+        "field": "datesConfirmed",
+        "status": "accepted",
+        "value": false
+      },
+      {
+        "index": 4,
+        "field": "description",
+        "status": "accepted",
+        "value": "Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.",
+        "tier": 2,
+        "source": "https://hermanus-tourism.co.za/whale-watching-in-hermanus-south-africa-2022%ef%bf%bc/"
+      },
+      {
+        "index": 5,
+        "field": "tags",
+        "status": "accepted",
+        "value": {
+          "tags": [
+            "nature",
+            "whale-watching",
+            "wildlife"
+          ],
+          "unmappedTags": []
+        }
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue",
+      "official website or booking link"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [],
+    "record": {
+      "id": "evt_88f80e76734d",
+      "type": "event",
+      "version": 1,
+      "name": "Southern Right Whale Season in Hermanus",
+      "town": "Hermanus",
+      "whenText": "June to December each year (7 months) (local time, Africa/Johannesburg). Dates not yet confirmed.",
+      "tags": [
+        "nature",
+        "whale-watching",
+        "wildlife"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue",
+        "official website or booking link"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Created evt_88f80e76734d (v1): 5 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_88f80e76734d"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "submit_findings"
+  }
+}

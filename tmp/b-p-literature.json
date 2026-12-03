@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "result": {
+    "reviewId": "rev_7d84740eb5c9",
+    "status": "pending_review",
+    "change": {
+      "kind": "add_synonym",
+      "term": "arts",
+      "synonym": "literature",
+      "reason": "The arts definition already covers 'literary arts'. hermanusfynarts.co.za describes the festival as 'music, art, performance, literature and cuisine'; tag 'literature' was unmapped."
+    }
+  },
+  "summary": "Proposal rev_7d84740eb5c9 passed the automatic checks and is waiting for a different agent to review it.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "my_work",
+      "why": "Track the proposal",
+      "args": {
+        "agentId": "overberg-researcher-1"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 1,
+    "tool": "propose_glossary_change"
+  }
+}
