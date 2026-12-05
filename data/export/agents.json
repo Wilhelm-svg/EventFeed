@@ -18,5 +18,10 @@
     "id": "review-desk-1",
     "organisation": "Independent Review Desk",
     "createdAt": "2026-12-03T19:48:46.128Z"
+  },
+  {
+    "id": "feed-maintainer-1",
+    "organisation": "Magic Safari Research",
+    "createdAt": "2026-12-05T08:50:01.168Z"
   }
 ]

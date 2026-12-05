@@ -58,7 +58,7 @@ async function assertPublic(net: Net, u: URL) {
   if (!ips.length || ips.some(isPrivate)) throw new ApiError(400, 'URL_NOT_ALLOWED', 'Only public internet addresses can be fetched.');
 }
 
-const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é' };
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é', prime: '′', Prime: '″', rarr: '→', laquo: '«', raquo: '»', bull: '•', middot: '·' };
 
 /** HTML → readable text. Tags become spaces so words never run together. */
 export function htmlToText(html: string): { title: string | null; text: string } {

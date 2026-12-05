@@ -1,6 +1,6 @@
 // usage: node batch.mjs <file.json>  where file is [{label, method, path, body?}]
 import fs from 'node:fs';
-const dir = 'c:/Users/wmull/src/EventFeed/tmp/';
+const dir = './tmp/';
 const key = fs.readFileSync(dir + 'key.txt', 'utf8').trim();
 const calls = JSON.parse(fs.readFileSync(dir + process.argv[2], 'utf8'));
 const out = [];

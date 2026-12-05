@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-05T09:06:58.524Z",
+  "pages": 9,
+  "claims": 63,
+  "ok": 9,
+  "changed": 0,
+  "unreachable": 0,
+  "claimsNeedingAgent": 0,
+  "details": [
+    {
+      "url": "https://www.hermanusfynarts.co.za/",
+      "status": "ok",
+      "claims": 18,
+      "newSnapshotId": "snp_eb087dd37579f140",
+      "needsAgent": []
+    },
+    {
+      "url": "https://hermanuscountrymarket.co.za/",
+      "status": "ok",
+      "claims": 8,
+      "newSnapshotId": "snp_f21b01a097f04206",
+      "needsAgent": []
+    },
+    {
+      "url": "https://hermanus-tourism.co.za/things-to-do/whale-watching/",
+      "status": "ok",
+      "claims": 3,
+      "newSnapshotId": "snp_27f579174b1a355a",
+      "needsAgent": []
+    },
+    {
+      "url": "https://www.whalehermanus.com/",
+      "status": "ok",
+      "claims": 4,
+      "newSnapshotId": "snp_0b9adc67078db5c0",
+      "needsAgent": []
+    },
+    {
+      "url": "https://kalfiefees-hermanus.co.za/",
+      "status": "ok",
+      "claims": 2,
+      "newSnapshotId": "snp_266c316cee78ec1c",
+      "needsAgent": []
+    },
+    {
+      "url": "https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/",
+      "status": "ok",
+      "claims": 17,
+      "newSnapshotId": "snp_07574fb0a9186c74",
+      "needsAgent": []
+    },
+    {
+      "url": "https://rotaryhermanus.co.za/hermanus-carols-2026/",
+      "status": "ok",
+      "claims": 7,
+      "newSnapshotId": "snp_0a867922ba870253",
+      "needsAgent": []
+    },
+    {
+      "url": "https://www.hpf1855.co.za/",
+      "status": "ok",
+      "claims": 1,
+      "newSnapshotId": "snp_2461dd3d19ab8f10",
+      "needsAgent": []
+    },
+    {
+      "url": "https://hermanuswhalefestival.co.za/",
+      "status": "ok",
+      "claims": 3,
+      "newSnapshotId": "snp_d9bce1fd7c92298a",
+      "needsAgent": []
+    }
+  ]
+}

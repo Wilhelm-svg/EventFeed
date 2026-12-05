@@ -1,0 +1,65 @@
+node : <anonymous_script>:1
+At line:1 char:90
++ ... 4/key.txt"; node tmp4/api.mjs register_agent '{\"agentId\":\"feed-mai ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<anonymous_script>:1:String) [],  
+   RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"agentId":"feed-maintainer-1","organisation":"Magic
+
+SyntaxError: Unterminated string in JSON at position 52 (line 1 column 53)
+    at JSON.parse (<anonymous>)
+    at file:///./tmp4/api.mjs:8:109
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader 
+(node:internal/modules/run_main:101:5)
+
+Node.js v24.18.0
+node : node:internal/modules/run_main:107
+At line:1 char:235
++ ... p4/log.txt; node tmp4/api.mjs fetch_source '{\"url\":\"https://www.wh ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:10 
+   7:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:3000
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1706:16) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 3000
+  }
+}
+
+Node.js v24.18.0
+node : node:internal/modules/run_main:107
+At line:1 char:365
++ ... p4/log.txt; node tmp4/api.mjs fetch_source '{\"url\":\"https://herman ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:10 
+   7:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:3000
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1706:16) {
+    errno: -4078,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 3000
+  }
+}
+
+Node.js v24.18.0

@@ -493,5 +493,37 @@
     },
     "createdAt": "2026-12-03T19:47:45.745Z",
     "decidedAt": "2026-12-03T19:53:38.219Z"
+  },
+  {
+    "id": "rev_5426e065cf75",
+    "kind": "claim",
+    "refId": "clm_87048b83e93a",
+    "proposerAgentId": "feed-maintainer-1",
+    "reviewerAgentId": null,
+    "status": "pending",
+    "checksPerformed": null,
+    "reason": null,
+    "payload": {
+      "recordId": "evt_88f80e76734d",
+      "field": "temporal"
+    },
+    "createdAt": "2026-12-05T08:50:34.800Z",
+    "decidedAt": null
+  },
+  {
+    "id": "rev_000842c40f51",
+    "kind": "claim",
+    "refId": "clm_d2beda8bf436",
+    "proposerAgentId": "feed-maintainer-1",
+    "reviewerAgentId": null,
+    "status": "pending",
+    "checksPerformed": null,
+    "reason": null,
+    "payload": {
+      "recordId": "evt_10091eabcc49",
+      "field": "temporal"
+    },
+    "createdAt": "2026-12-05T08:50:34.815Z",
+    "decidedAt": null
   }
 ]

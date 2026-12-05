@@ -1,0 +1,223 @@
+{
+  "ok": true,
+  "result": {
+    "trip": {
+      "location": "Hermanus",
+      "stay": {
+        "start": "2027-09-04",
+        "end": "2027-09-13"
+      },
+      "interests": [
+        "wildlife",
+        "whale-watching",
+        "market",
+        "festival",
+        "outdoors"
+      ],
+      "audience": "family"
+    },
+    "recommended": [
+      {
+        "id": "evt_b4d8d95350d8",
+        "name": "Hermanus Country Market",
+        "description": "Weekly open-air market of hand-made, home-made and local goods, with fresh produce, artisan foods, music, flowers and plants, and a Kiddies' Corner and jungle gym for children.",
+        "whenText": "Every Saturday, 09:00–14:00 (local time, Africa/Johannesburg)",
+        "timingKind": "repeats",
+        "venue": "Hermanus Cricket Club",
+        "tags": [
+          "culinary",
+          "family-friendly",
+          "market",
+          "music",
+          "pet-friendly"
+        ],
+        "relevance": {
+          "band": "high",
+          "bandReason": "High: on during the stay, matches market, tagged family-friendly.",
+          "matchedInterests": [
+            "market"
+          ],
+          "reasons": [
+            "When: Happens every saturday: 2 date(s) fall within your dates (2027-09-04, 2027-09-11)",
+            "Matches interests: market (you asked \"markets\").",
+            "Tagged family-friendly."
+          ]
+        },
+        "confidence": {
+          "level": "verified",
+          "reasons": [
+            "Dates from a tier 1 source (https://hermanuscountrymarket.co.za/).",
+            "Reviewed by an independent agent; no open conflicts."
+          ]
+        },
+        "actionability": {
+          "level": "official-site",
+          "next": "Check details on the official site: https://hermanuscountrymarket.co.za"
+        },
+        "caveats": []
+      },
+      {
+        "id": "evt_b2b8bd14c7e0",
+        "name": "Hermanus parkrun",
+        "description": "A free, timed 5km run or walk every Saturday morning, open to everyone from beginners to Olympians; family and dog friendly.",
+        "whenText": "Every Saturday, 08:00 (local time, Africa/Johannesburg)",
+        "timingKind": "repeats",
+        "venue": "Forest Adventures, Hemel-en-Aarde Valley",
+        "tags": [
+          "family-friendly",
+          "outdoors",
+          "pet-friendly"
+        ],
+        "relevance": {
+          "band": "high",
+          "bandReason": "High: on during the stay, matches outdoors, tagged family-friendly.",
+          "matchedInterests": [
+            "outdoors"
+          ],
+          "reasons": [
+            "When: Happens every saturday: 2 date(s) fall within your dates (2027-09-04, 2027-09-11)",
+            "Matches interests: outdoors.",
+            "Tagged family-friendly."
+          ]
+        },
+        "confidence": {
+          "level": "verified",
+          "reasons": [
+            "Dates from a tier 2 source (https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/).",
+            "Reviewed by an independent agent; no open conflicts."
+          ]
+        },
+        "actionability": {
+          "level": "official-site",
+          "next": "Check details on the official site: http://www.parkrun.co.za/hermanus"
+        },
+        "caveats": [
+          "Runs rain or shine; you set your own pace."
+        ]
+      },
+      {
+        "id": "evt_88f80e76734d",
+        "name": "Southern Right Whale Season in Hermanus",
+        "description": "Large numbers of Southern Right Whales congregate in Walker Bay off Hermanus for mating from June to December; several other whale species can be seen in the area all year.",
+        "whenText": "June to November each year (6 months) (local time, Africa/Johannesburg)",
+        "timingKind": "season",
+        "venue": null,
+        "tags": [
+          "nature",
+          "whale-watching",
+          "wildlife"
+        ],
+        "relevance": {
+          "band": "medium",
+          "bandReason": "Medium, not high, because it is not tagged family-friendly (unknown, not unsuitable).",
+          "matchedInterests": [
+            "wildlife",
+            "whale-watching"
+          ],
+          "reasons": [
+            "When: In season every year in September, which overlaps your dates. This is a season: the record gives months, not specific days or times.",
+            "Matches interests: wildlife, whale-watching.",
+            "Not tagged family-friendly; suitability unknown, not ruled out."
+          ]
+        },
+        "confidence": {
+          "level": "uncertain",
+          "reasons": [
+            "Dates from a tier 3 source (https://www.whalehermanus.com/).",
+            "Dates not yet checked by an independent reviewer.",
+            "Dates come only from a listing or unknown site, not the organiser or tourism body."
+          ]
+        },
+        "actionability": {
+          "level": "source-only",
+          "next": "No official site on record. Confirm with the organiser before telling the client (source: https://www.whalehermanus.com/)."
+        },
+        "caveats": [
+          "People travel \"in the hope of spotting\" whales; a local operator gives the season as early June to late November.",
+          "Dates not yet checked by an independent reviewer.",
+          "Dates come only from a listing or unknown site, not the organiser or tourism body.",
+          "Venue not on record."
+        ]
+      },
+      {
+        "id": "evt_e2eafda92a04",
+        "name": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+        "description": "A Saturday food and wine market (boeremark) at Hermanuspietersfontein in the Hemel-en-Aarde Village, Hermanus.",
+        "whenText": "Every Saturday, 09:00–13:00 (local time, Africa/Johannesburg)",
+        "timingKind": "repeats",
+        "venue": "Hemel-en-Aarde Village",
+        "tags": [
+          "culinary",
+          "market",
+          "wine"
+        ],
+        "relevance": {
+          "band": "medium",
+          "bandReason": "Medium, not high, because it is not tagged family-friendly (unknown, not unsuitable).",
+          "matchedInterests": [
+            "market"
+          ],
+          "reasons": [
+            "When: Happens every saturday: 2 date(s) fall within your dates (2027-09-04, 2027-09-11)",
+            "Matches interests: market (you asked \"markets\").",
+            "Not tagged family-friendly; suitability unknown, not ruled out."
+          ]
+        },
+        "confidence": {
+          "level": "verified",
+          "reasons": [
+            "Dates from a tier 2 source (https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/).",
+            "Reviewed by an independent agent; no open conflicts."
+          ]
+        },
+        "actionability": {
+          "level": "source-only",
+          "next": "No official site on record. Confirm with the organiser before telling the client (source: https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/)."
+        },
+        "caveats": [
+          "Only the tourism body lists this market; the winery's own site (hpf1855.com) did not mention it when checked, so confirm it is still running before recommending."
+        ]
+      }
+    ],
+    "alsoHappening": [],
+    "needsAttention": [],
+    "excluded": [],
+    "needsResearch": [],
+    "legend": {
+      "relevance": "high = certainly on during the stay and fits the interests/audience; medium = fits but timing is a typical pattern or no interests were given; low = on during the stay but matches none of the interests.",
+      "confidence": "verified = reviewed dates from an official or tourism source; provisional = not yet reviewed; uncertain = unconfirmed edition, weak source or conflicting sources.",
+      "actionability": "bookable = booking link on record; official-site = official site to check; source-only = confirm with the organiser first."
+    }
+  },
+  "summary": "4 recommended for Hermanus, 2027-09-04 to 2027-09-13 (3 verified, 0 provisional, 1 uncertain); 0 also on; 0 need attention; 0 known events lack dates.",
+  "warnings": [
+    "Interpreted \"4 September 2027 to 13 September 2027\" as 2027-09-04 to 2027-09-13."
+  ],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "See every source behind a recommendation",
+      "args": {
+        "id": "evt_b4d8d95350d8"
+      }
+    },
+    {
+      "tool": "check_saved_events",
+      "why": "When revisiting the trip later, see what changed since you saved these events",
+      "args": {
+        "eventIds": [
+          "evt_b4d8d95350d8",
+          "evt_b2b8bd14c7e0",
+          "evt_88f80e76734d",
+          "evt_e2eafda92a04"
+        ],
+        "since": "2026-12-05T09:06:56.940Z"
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 4,
+    "tool": "trip_feed"
+  }
+}

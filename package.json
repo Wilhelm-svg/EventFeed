@@ -2,13 +2,18 @@
   "name": "eventfeed",
   "version": "0.1.0",
   "private": true,
+  "description": "Evidence-backed event feed for travel planners, researched and maintained by AI agents over MCP and REST.",
+  "keywords": ["mcp", "ai-agents", "travel", "events", "data-quality", "provenance"],
+  "engines": { "node": ">=20" },
   "type": "module",
   "scripts": {
     "dev": "tsx src/server.ts",
     "test": "vitest --run",
     "mcp": "tsx src/mcp-stdio.ts",
     "smoke": "tsx scripts/smoke.ts",
-    "export": "tsx scripts/export.ts"
+    "export": "tsx scripts/export.ts",
+    "examples": "tsx scripts/examples.ts",
+    "recheck": "tsx scripts/recheck.ts"
   },
   "dependencies": {
     "better-sqlite3": "^13.2.0",

@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_bc0d66ea76ad",
+    "recordId": "evt_10091eabcc49",
+    "recordVersion": 4,
+    "created": false,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            10
+          ],
+          "typicalDates": "early October (the 2026 festival ran 2-4 October 2026); next edition not yet announced"
+        },
+        "tier": 1,
+        "source": "https://hermanuswhalefestival.co.za/",
+        "reviewId": "rev_000842c40f51"
+      },
+      {
+        "index": 1,
+        "field": "officialUrl",
+        "status": "accepted",
+        "value": "https://hermanuswhalefestival.co.za",
+        "tier": 1,
+        "source": "https://hermanuswhalefestival.co.za/"
+      },
+      {
+        "index": 2,
+        "field": "description",
+        "status": "accepted",
+        "value": "Annual eco-marine festival celebrating the return of southern right whales to Hermanus, with land-based whale watching.",
+        "tier": 1,
+        "source": "https://hermanuswhalefestival.co.za/"
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [],
+    "unmappedTags": [
+      "crafts"
+    ],
+    "record": {
+      "id": "evt_10091eabcc49",
+      "type": "event",
+      "version": 4,
+      "name": "Hermanus Whale Festival",
+      "town": "Hermanus",
+      "whenText": "Every year in October. early October (the 2026 festival ran 2-4 October 2026); next edition not yet announced (local time, Africa/Johannesburg). Dates not yet confirmed.",
+      "tags": [
+        "arts",
+        "family-friendly",
+        "festival",
+        "music",
+        "whale-watching"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [],
+      "matchReasons": []
+    }
+  },
+  "summary": "Updated evt_10091eabcc49 (v4): 2 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_10091eabcc49"
+      }
+    },
+    {
+      "tool": "lookup_glossary",
+      "why": "Tags not in the glossary: crafts. Check for a matching term, or propose one with propose_glossary_change",
+      "args": {
+        "q": "crafts"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 4,
+    "tool": "submit_findings"
+  }
+}

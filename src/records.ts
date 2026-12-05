@@ -45,8 +45,13 @@ export function whenText(t: Temporal | undefined, datesConfirmed?: boolean): str
     if (t.typicalDates) s += `. ${t.typicalDates}`;
   }
   s += ` (local time, ${t.timezone})`;
-  return datesConfirmed === false ? `${s}. Dates not yet confirmed.` : s;
+  // A season has no edition to confirm, so "dates not confirmed" never applies to it.
+  return datesConfirmed === false && t.type !== 'seasonal' ? `${s}. Dates not yet confirmed.` : s;
 }
+
+/** Contradicting claims that still disagree with the current value. A later correction that adopts the same value resolves the conflict. */
+export const openConflictClaims = (rec: RecordRow, claims: ClaimRow[]) =>
+  claims.filter((c) => c.status === 'contradicting' && JSON.stringify(c.canonical) !== JSON.stringify(rec.data[c.field]));
 
 /** Decision-ready = a planner can act on it. Returns what is still missing. */
 export function quality(rec: RecordRow, claims: ClaimRow[]): { decisionReady: boolean; missingInformation: string[]; unreviewedFields: string[]; openConflicts: string[] } {
@@ -66,7 +71,7 @@ export function quality(rec: RecordRow, claims: ClaimRow[]): { decisionReady: bo
     if (!has('childPolicy')) missing.push('children policy');
   }
   const unreviewedFields = [...new Set(claims.filter((c) => c.status === 'provisional').map((c) => c.field))];
-  const openConflicts = [...new Set(claims.filter((c) => c.status === 'contradicting').map((c) => c.field))];
+  const openConflicts = [...new Set(openConflictClaims(rec, claims).map((c) => c.field))];
   const decisionReady = missing.length === 0 && unreviewedFields.length === 0 && openConflicts.length === 0;
   return { decisionReady, missingInformation: missing, unreviewedFields, openConflicts };
 }
@@ -104,7 +109,7 @@ export function present(db: Db, rec: RecordRow, detail: 'summary' | 'full', matc
     ...summary,
     data: d,
     provenance: Object.fromEntries(Object.keys(d).filter((f) => FIELDS[rec.type][f]).map((f) => [f, field(f)])),
-    conflicts: claims.filter((c) => c.status === 'contradicting').map((c) => ({
+    conflicts: openConflictClaims(rec, claims).map((c) => ({
       field: c.field, currentValue: d[c.field], otherValue: c.canonical, otherSource: c.sourceUrl, otherTier: c.tier, excerpt: c.excerpt,
     })),
     pendingChanges: claims.filter((c) => c.status === 'pending_review').map((c) => ({ field: c.field, proposedValue: c.canonical, source: c.sourceUrl, tier: c.tier })),

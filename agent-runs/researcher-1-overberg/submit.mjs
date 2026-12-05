@@ -1,6 +1,6 @@
 // usage: node submit.mjs dry|save [label]
 import fs from 'node:fs';
-const dir = 'c:/Users/wmull/src/EventFeed/tmp/';
+const dir = './tmp/';
 const [mode, only] = process.argv.slice(2);
 const key = fs.readFileSync(dir + 'key.txt', 'utf8').trim();
 const subs = JSON.parse(fs.readFileSync(dir + 'subs.json', 'utf8'));

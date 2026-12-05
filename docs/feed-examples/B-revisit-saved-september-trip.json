@@ -1,0 +1,142 @@
+{
+  "request": {
+    "eventIds": [
+      "evt_b4d8d95350d8",
+      "evt_b2b8bd14c7e0",
+      "evt_88f80e76734d",
+      "evt_e2eafda92a04"
+    ],
+    "since": "2026-12-03T19:53:06.143Z"
+  },
+  "ok": true,
+  "result": {
+    "since": "2026-12-03T19:53:06.143Z",
+    "events": [
+      {
+        "id": "evt_b4d8d95350d8",
+        "name": "Hermanus Country Market",
+        "verdict": "unchanged",
+        "versionThen": 1,
+        "versionNow": 1,
+        "whenText": "Every Saturday, 09:00–14:00 (local time, Africa/Johannesburg)",
+        "confidence": {
+          "level": "verified",
+          "reasons": [
+            "Dates from a tier 1 source (https://hermanuscountrymarket.co.za/).",
+            "Reviewed by an independent agent; no open conflicts."
+          ]
+        },
+        "changes": [],
+        "evidenceChanges": [],
+        "reviewChanges": [],
+        "versionReasons": [],
+        "alerts": []
+      },
+      {
+        "id": "evt_b2b8bd14c7e0",
+        "name": "Hermanus parkrun",
+        "verdict": "unchanged",
+        "versionThen": 1,
+        "versionNow": 1,
+        "whenText": "Every Saturday, 08:00 (local time, Africa/Johannesburg)",
+        "confidence": {
+          "level": "verified",
+          "reasons": [
+            "Dates from a tier 2 source (https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/).",
+            "Reviewed by an independent agent; no open conflicts."
+          ]
+        },
+        "changes": [],
+        "evidenceChanges": [],
+        "reviewChanges": [],
+        "versionReasons": [],
+        "alerts": []
+      },
+      {
+        "id": "evt_88f80e76734d",
+        "name": "Southern Right Whale Season in Hermanus",
+        "verdict": "check",
+        "versionThen": 2,
+        "versionNow": 4,
+        "whenText": "June to November each year (6 months) (local time, Africa/Johannesburg)",
+        "confidence": {
+          "level": "uncertain",
+          "reasons": [
+            "Dates from a tier 3 source (https://www.whalehermanus.com/).",
+            "Dates not yet checked by an independent reviewer.",
+            "Dates come only from a listing or unknown site, not the organiser or tourism body."
+          ]
+        },
+        "changes": [
+          {
+            "field": "temporal",
+            "before": null,
+            "now": {
+              "type": "seasonal",
+              "startMonth": 6,
+              "endMonth": 11,
+              "timezone": "Africa/Johannesburg"
+            }
+          },
+          {
+            "field": "whatToExpect",
+            "before": null,
+            "now": "People travel \"in the hope of spotting\" whales; a local operator gives the season as early June to late November."
+          }
+        ],
+        "evidenceChanges": [],
+        "reviewChanges": [],
+        "versionReasons": [
+          {
+            "version": 3,
+            "reason": "submission sub_f1096a1cf6f5"
+          },
+          {
+            "version": 4,
+            "reason": "submission sub_760c7572b3ca"
+          }
+        ],
+        "alerts": [
+          "Dates changed: check the itinerary still fits."
+        ]
+      },
+      {
+        "id": "evt_e2eafda92a04",
+        "name": "Hermanuspietersfontein Food and Wine Market (Boeremark)",
+        "verdict": "unchanged",
+        "versionThen": 1,
+        "versionNow": 1,
+        "whenText": "Every Saturday, 09:00–13:00 (local time, Africa/Johannesburg)",
+        "confidence": {
+          "level": "verified",
+          "reasons": [
+            "Dates from a tier 2 source (https://hermanus-tourism.co.za/things-to-do/festivals-and-markets/).",
+            "Reviewed by an independent agent; no open conflicts."
+          ]
+        },
+        "changes": [],
+        "evidenceChanges": [],
+        "reviewChanges": [],
+        "versionReasons": [],
+        "alerts": []
+      }
+    ]
+  },
+  "summary": "4 saved event(s): 3 unchanged, 0 changed, 1 to check, 0 to remove.",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "See what changed in Southern Right Whale Season in Hermanus and its sources",
+      "args": {
+        "id": "evt_88f80e76734d",
+        "history": true
+      }
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 4,
+    "tool": "check_saved_events"
+  }
+}

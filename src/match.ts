@@ -31,7 +31,13 @@ export function seasonMonths(start: number, end: number): number[] {
 export function matchWhen(t: Temporal, r: DateRange): string | null {
   if (t.type === 'dated') {
     const end = t.endDate ?? t.startDate;
-    return t.startDate <= r.end && end >= r.start ? `Takes place within your dates (${t.startDate}${t.endDate ? ` to ${t.endDate}` : ''})` : null;
+    if (!(t.startDate <= r.end && end >= r.start)) return null;
+    const span = t.endDate ? `${t.startDate} to ${t.endDate}` : t.startDate;
+    if (t.startDate >= r.start && end <= r.end) return `Takes place within your dates (${span})`;
+    // Partial overlap: say exactly which days the traveller can attend.
+    const from = t.startDate > r.start ? t.startDate : r.start;
+    const to = end < r.end ? end : r.end;
+    return `Overlaps your dates only on ${from === to ? from : `${from} to ${to}`} (it runs ${span})`;
   }
 
   const months = rangeMonths(r);

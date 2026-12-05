@@ -21,6 +21,12 @@ export const PAGES: Record<string, { status?: number; contentType?: string; body
   'https://www.hermanusfynarts.co.za/tickets': {
     body: html('Tickets', '<p>Festival passes cost R1 200 and single tickets R250. Book at https://www.hermanusfynarts.co.za/tickets</p><p>The festival now runs 24 June 2027 &ndash; 5 July 2027.</p>'),
   },
+  'https://whales.example.org/season': {
+    body: html('Whales in Hermanus', '<p>Southern right whales visit Hermanus from June to November each year, with most whales in September and October.</p><p>The Hermanus Whale Festival is held every year in late September or early October. The 2026 Whale Festival ran 2 to 4 October 2026.</p><p>Fun for the whole family with a kiddies arena.</p>'),
+  },
+  'https://www.hermanusfynarts.co.za/news': {
+    body: html('FynArts news', '<p>Notice: the FynArts Old Harbour Sunset Concert on 6 March 2027 has been cancelled.</p>'),
+  },
   'https://old.example.org/moved': { status: 301, location: 'https://www.hermanusfynarts.co.za/', body: '' },
   'https://evil.example.org/redirect': { status: 302, location: 'http://internal.test/admin', body: '' },
   'https://big.example.org/': { body: '', tooLarge: true },
@@ -39,9 +45,9 @@ export const fakeNet: Net = {
   },
 };
 
-export function setup() {
+export function setup(now: () => Date = () => NOW) {
   const db = createDb(':memory:');
-  const app = createApp({ db, now: () => NOW, net: fakeNet });
+  const app = createApp({ db, now, net: fakeNet });
   let id = 1;
   const keys: Record<string, string> = {};
   const raw = async (name: string, args: Record<string, unknown>, key?: string) => {

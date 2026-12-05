@@ -1,3 +1,5 @@
+> **Historical:** this describes the prototype (5 hand-curated events). The current data and every source are in `data/export/records.json`. Current design: [DESIGN.md](../DESIGN.md).
+
 # Event sources
 
 All sources checked on 2026-11-22. Facts that were not confirmed are left out of `events.json` and show up in the API's `missingInformation`.

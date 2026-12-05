@@ -1,4 +1,4 @@
-$T = 'c:\Users\wmull\src\EventFeed\tmp'
+$T = '.\tmp'
 node "$T\api.mjs" GET "/api/records/search?location=Hermanus&limit=100" - "$T\search.json" | Out-Null
 $s = Get-Content "$T\search.json" -Raw | ConvertFrom-Json
 $out = @($s.summary)

@@ -690,7 +690,7 @@
   {
     "id": "evt_88f80e76734d",
     "type": "event",
-    "version": 2,
+    "version": 4,
     "data": {
       "name": "Southern Right Whale Season in Hermanus",
       "town": "Hermanus",
@@ -703,10 +703,17 @@
         "whale-watching",
         "wildlife"
       ],
-      "unmappedTags": []
+      "unmappedTags": [],
+      "temporal": {
+        "type": "seasonal",
+        "startMonth": 6,
+        "endMonth": 11,
+        "timezone": "Africa/Johannesburg"
+      },
+      "whatToExpect": "People travel \"in the hope of spotting\" whales; a local operator gives the season as early June to late November."
     },
     "createdAt": "2026-12-03T19:44:57.829Z",
-    "updatedAt": "2026-12-03T19:53:05.122Z",
+    "updatedAt": "2026-12-05T08:51:18.864Z",
     "claims": [
       {
         "id": "clm_53ec0759392c",
@@ -842,20 +849,74 @@
         "status": "contradicting",
         "note": "Kept the current value (tier 2 source). This claim comes from a tier 3 source.",
         "createdAt": "2026-12-03T19:45:28.277Z"
+      },
+      {
+        "id": "clm_87048b83e93a",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "feed-maintainer-1",
+        "field": "temporal",
+        "raw": {
+          "type": "seasonal",
+          "startMonth": "June",
+          "endMonth": "November"
+        },
+        "canonical": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 11,
+          "timezone": "Africa/Johannesburg"
+        },
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "the Whale season is early June to late November",
+        "status": "provisional",
+        "note": null,
+        "createdAt": "2026-12-05T08:50:34.800Z"
+      },
+      {
+        "id": "clm_fe37437e2c97",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "feed-maintainer-1",
+        "field": "whatToExpect",
+        "raw": "Whales are wild and come close to shore in these months; a local operator describes the season as early June to late November. Sightings on a given day are not guaranteed.",
+        "canonical": "Whales are wild and come close to shore in these months; a local operator describes the season as early June to late November. Sightings on a given day are not guaranteed.",
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "in the hope of spotting one of these gentle creatures",
+        "status": "superseded",
+        "note": null,
+        "createdAt": "2026-12-05T08:50:34.800Z"
+      },
+      {
+        "id": "clm_9abe4b42de64",
+        "recordId": "evt_88f80e76734d",
+        "agentId": "feed-maintainer-1",
+        "field": "whatToExpect",
+        "raw": "People travel \"in the hope of spotting\" whales; a local operator gives the season as early June to late November.",
+        "canonical": "People travel \"in the hope of spotting\" whales; a local operator gives the season as early June to late November.",
+        "sourceUrl": "https://www.whalehermanus.com/",
+        "tier": 3,
+        "tierBasis": "source-registry",
+        "excerpt": "in the hope of spotting one of these gentle creatures",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-05T08:51:18.864Z"
       }
     ]
   },
   {
     "id": "evt_10091eabcc49",
     "type": "event",
-    "version": 3,
+    "version": 4,
     "data": {
       "name": "Hermanus Whale Festival",
       "town": "Hermanus",
       "region": "Western Cape",
       "country": "South Africa",
       "datesConfirmed": false,
-      "description": "Annual eco-arts festival celebrating the arrival of the Southern Right Whales, with arts and crafts markets, music stages, a kiddies arena, eco-marquees, food stalls and theatre.",
+      "description": "Annual eco-marine festival celebrating the return of southern right whales to Hermanus, with land-based whale watching.",
       "tags": [
         "arts",
         "family-friendly",
@@ -865,10 +926,20 @@
       ],
       "unmappedTags": [
         "crafts"
-      ]
+      ],
+      "temporal": {
+        "type": "recurring",
+        "frequency": "annual",
+        "timezone": "Africa/Johannesburg",
+        "months": [
+          10
+        ],
+        "typicalDates": "early October (the 2026 festival ran 2-4 October 2026); next edition not yet announced"
+      },
+      "officialUrl": "https://hermanuswhalefestival.co.za"
     },
     "createdAt": "2026-12-03T19:44:57.850Z",
-    "updatedAt": "2026-12-03T19:53:05.143Z",
+    "updatedAt": "2026-12-05T08:50:34.815Z",
     "claims": [
       {
         "id": "clm_8447ba1cfdd3",
@@ -958,7 +1029,7 @@
         "tier": 3,
         "tierBasis": "source-registry",
         "excerpt": "with all manner of Arts & Crafts markets, large stages for music bands and DJs, kiddies arena, Eco-marquees showcasing the diverse marine creatures, all sorts of cuisine and food stalls, drama, theatre groups and stage show performances",
-        "status": "accepted",
+        "status": "superseded",
         "note": null,
         "createdAt": "2026-12-03T19:44:57.850Z"
       },
@@ -997,6 +1068,66 @@
         "status": "accepted",
         "note": null,
         "createdAt": "2026-12-03T19:44:57.850Z"
+      },
+      {
+        "id": "clm_d2beda8bf436",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "feed-maintainer-1",
+        "field": "temporal",
+        "raw": {
+          "type": "recurring",
+          "frequency": "annual",
+          "months": [
+            "October"
+          ],
+          "typicalDates": "early October (the 2026 festival ran 2-4 October 2026); next edition not yet announced"
+        },
+        "canonical": {
+          "type": "recurring",
+          "frequency": "annual",
+          "timezone": "Africa/Johannesburg",
+          "months": [
+            10
+          ],
+          "typicalDates": "early October (the 2026 festival ran 2-4 October 2026); next edition not yet announced"
+        },
+        "sourceUrl": "https://hermanuswhalefestival.co.za/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "Taking place from 2-4 October 2026",
+        "status": "provisional",
+        "note": null,
+        "createdAt": "2026-12-05T08:50:34.815Z"
+      },
+      {
+        "id": "clm_d08f5ec37b4b",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "feed-maintainer-1",
+        "field": "officialUrl",
+        "raw": "https://hermanuswhalefestival.co.za/",
+        "canonical": "https://hermanuswhalefestival.co.za",
+        "sourceUrl": "https://hermanuswhalefestival.co.za/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "Hermanus Whale Festival",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-05T08:50:34.815Z"
+      },
+      {
+        "id": "clm_d2bdf4b56316",
+        "recordId": "evt_10091eabcc49",
+        "agentId": "feed-maintainer-1",
+        "field": "description",
+        "raw": "Annual eco-marine festival celebrating the return of southern right whales to Hermanus, with land-based whale watching.",
+        "canonical": "Annual eco-marine festival celebrating the return of southern right whales to Hermanus, with land-based whale watching.",
+        "sourceUrl": "https://hermanuswhalefestival.co.za/",
+        "tier": 1,
+        "tierBasis": "declared-by-agent",
+        "excerpt": "the world's only eco-marine festival",
+        "status": "accepted",
+        "note": null,
+        "createdAt": "2026-12-05T08:50:34.815Z"
       }
     ]
   },

@@ -13,7 +13,7 @@ describe('MCP', () => {
     expect((await rpc(app, 'notifications/initialized', undefined, true)).status).toBe(202);
     const list = await rpc(app, 'tools/list');
     const names = list.body.result.tools.map((t: any) => t.name);
-    expect(names).toEqual(['register_agent', 'get_instructions', 'search_records', 'get_record', 'fetch_source', 'submit_findings', 'submit_rate', 'lookup_glossary', 'propose_glossary_change', 'browse_knowledge', 'get_knowledge', 'propose_knowledge', 'list_pending_reviews', 'submit_review', 'my_work']);
+    expect(names).toEqual(['register_agent', 'get_instructions', 'search_records', 'trip_feed', 'check_saved_events', 'get_record', 'fetch_source', 'submit_findings', 'submit_rate', 'lookup_glossary', 'propose_glossary_change', 'browse_knowledge', 'get_knowledge', 'propose_knowledge', 'list_pending_reviews', 'submit_review', 'my_work']);
     for (const t of list.body.result.tools) {
       expect(t.inputSchema.type).toBe('object');
       expect(t.description.length).toBeGreaterThan(40);
@@ -32,7 +32,7 @@ describe('MCP', () => {
   it('get_instructions explains the rules and every tool, with full schemas on request', async () => {
     const { call } = setup();
     const r = await call('get_instructions', {});
-    expect(r.result.tools).toHaveLength(15);
+    expect(r.result.tools).toHaveLength(17);
     expect(r.result.rules.join(' ')).toMatch(/exact words/);
     const one = await call('get_instructions', { tool: 'submit_findings' });
     expect(one.result.inputSchema.properties.claims).toBeDefined();
@@ -100,7 +100,7 @@ describe('MCP over stdio (desktop and IDE agent hosts)', () => {
     child.kill();
     const byId = (i: number | null) => lines.find((l) => l.id === i);
     expect(byId(1).result.serverInfo.name).toBe('eventfeed');
-    expect(byId(2).result.tools).toHaveLength(15);
+    expect(byId(2).result.tools).toHaveLength(17);
     expect(byId(null).error.code).toBe(-32700);
   }, 20000);
 });

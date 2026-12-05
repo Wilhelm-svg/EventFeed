@@ -1,0 +1,12 @@
+{
+  "events": 10,
+  "decisionReady": 3,
+  "eventsWithOpenConflicts": 0,
+  "onIn2027": 9,
+  "confidenceIn2027": {
+    "verified": 5,
+    "provisional": 0,
+    "uncertain": 4
+  },
+  "knownButNoDates": 0
+}

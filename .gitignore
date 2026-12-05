@@ -3,8 +3,8 @@ data/*.db
 data/*.db-*
 .env
 
-# API keys saved by agent runs
-tmp*/key.txt
-tmp/register-out.json
-tmp2/reg-out.json
-tmp3/reg.out.json
+# API keys and registration responses saved by agent runs (each holds a live key)
+agent-runs/**/key.txt
+agent-runs/researcher-1-overberg/register-out.json
+agent-runs/researcher-2-capecoast/reg-out.json
+agent-runs/reviewer-independent-desk/reg.out.json

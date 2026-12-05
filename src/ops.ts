@@ -13,6 +13,7 @@ import { termKey } from './normalize.js';
 import { GLOSSARY_DOMAINS } from './seed-data.js';
 import { rateInput, ratesFor, submitRate } from './rates.js';
 import { registerAgent, registerInput } from './auth.js';
+import { checkSaved, checkSavedInput, tripFeed, tripFeedInput } from './feed.js';
 import { KNOWLEDGE_CATEGORIES, allPackets, checkPacket, getPacket, indexEntry, newKnowledgeReview, packetInput } from './knowledge.js';
 
 const list = z.union([z.string(), z.array(z.string())]).transform((v) => (Array.isArray(v) ? v : [v]).flatMap((s) => s.split(',')).map((s) => s.trim()).filter(Boolean));
@@ -60,6 +61,22 @@ export const OPS: Op[] = [
     }),
     example: { location: 'Hermanus', when: 'September 2027', interests: ['family friendly'] },
     run: searchRecords,
+  },
+  {
+    name: 'trip_feed',
+    description: 'For planners: what is on during a traveller\'s stay, ranked for their interests and audience. Each event comes with why it is relevant, how confident the dates are, and what the planner can do next (book, check official site, or confirm). Also lists events needing attention (e.g. reported cancelled), excluded events and known events still missing dates.',
+    method: 'GET', path: '/api/feed', readOnly: true,
+    input: tripFeedInput,
+    example: { location: 'Hermanus', stay: '4 September 2027 to 13 September 2027', interests: ['wildlife', 'markets'], audience: 'family' },
+    run: tripFeed,
+  },
+  {
+    name: 'check_saved_events',
+    description: 'For planners revisiting a trip months later: for events saved earlier, what changed since then (dates, booking link, status), what is waiting for review, and whether each should stay in the itinerary.',
+    method: 'POST', path: '/api/feed/check', readOnly: true,
+    input: checkSavedInput,
+    example: { eventIds: ['evt_0123456789ab'], since: '2026-12-03T10:00:00Z', stay: '4 September 2027 to 13 September 2027' },
+    run: checkSaved,
   },
   {
     name: 'get_record',
@@ -267,6 +284,7 @@ function instructions(tool?: string): OpResult {
         '5. get_record: verify what was saved and the source behind each field.',
         '6. propose_glossary_change / propose_knowledge: add words or methods you needed.',
         '7. list_pending_reviews / submit_review: check other agents\' work. my_work: resume anything in flight.',
+        'Planning a trip instead? trip_feed (ranked, explained, confidence-labelled events for a stay) and check_saved_events (what changed since you last looked). No key needed.',
       ],
       rules: [
         'Every fact needs evidence: fetch the page with fetch_source, then quote its exact words as the excerpt with the snapshotId. Never guess or fill gaps; leave unknown fields out.',

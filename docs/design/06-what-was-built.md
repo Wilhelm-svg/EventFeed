@@ -1,3 +1,5 @@
+> **Historical snapshot** taken before the planner layer was added. It lists 14 tools and 60 tests; there are now 17 tools and 81 tests. Current design: [DESIGN.md](../../DESIGN.md).
+
 # EventFeed: what was built and how it works
 
 ## 1. What it is
@@ -444,7 +446,7 @@ The details are in `docs/agent-usability-report.md`.
 **Current state:**
 - The local database is empty, apart from the starting glossary, sources and the two starter packets.
 - **The server is stopped**, because the final restart was cancelled. Start it with `npm.cmd run dev`.
-- The previous prototype was not in git. A copy is in `.backup/prototype-v0/`, which is ignored by git.
+- The previous prototype was not in git. A copy is in `prototype/`.
 - Design documents are in `docs/`.
 
 ---

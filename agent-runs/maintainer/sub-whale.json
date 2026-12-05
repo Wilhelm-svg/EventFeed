@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "result": {
+    "submissionId": "sub_f1096a1cf6f5",
+    "recordId": "evt_88f80e76734d",
+    "recordVersion": 3,
+    "created": false,
+    "mergedInto": null,
+    "claims": [
+      {
+        "index": 0,
+        "field": "temporal",
+        "status": "provisional",
+        "value": {
+          "type": "seasonal",
+          "startMonth": 6,
+          "endMonth": 11,
+          "timezone": "Africa/Johannesburg"
+        },
+        "tier": 3,
+        "source": "https://www.whalehermanus.com/",
+        "reviewId": "rev_5426e065cf75"
+      },
+      {
+        "index": 1,
+        "field": "whatToExpect",
+        "status": "accepted",
+        "value": "Whales are wild and come close to shore in these months; a local operator describes the season as early June to late November. Sightings on a given day are not guaranteed.",
+        "tier": 3,
+        "source": "https://www.whalehermanus.com/"
+      }
+    ],
+    "decisionReady": false,
+    "missingInformation": [
+      "venue",
+      "official website or booking link",
+      "dates from an official or tourism-body source"
+    ],
+    "unreviewedFields": [
+      "temporal"
+    ],
+    "openConflicts": [
+      "temporal"
+    ],
+    "unmappedTags": [],
+    "record": {
+      "id": "evt_88f80e76734d",
+      "type": "event",
+      "version": 3,
+      "name": "Southern Right Whale Season in Hermanus",
+      "town": "Hermanus",
+      "whenText": "June to November each year (6 months) (local time, Africa/Johannesburg). Dates not yet confirmed.",
+      "tags": [
+        "nature",
+        "whale-watching",
+        "wildlife"
+      ],
+      "decisionReady": false,
+      "missingInformation": [
+        "venue",
+        "official website or booking link",
+        "dates from an official or tourism-body source"
+      ],
+      "unreviewedFields": [
+        "temporal"
+      ],
+      "openConflicts": [
+        "temporal"
+      ],
+      "matchReasons": []
+    }
+  },
+  "summary": "Updated evt_88f80e76734d (v3): 1 accepted, 1 provisional (live, awaiting review).",
+  "warnings": [],
+  "nextActions": [
+    {
+      "tool": "get_record",
+      "why": "Check what was saved, with sources",
+      "args": {
+        "id": "evt_88f80e76734d"
+      }
+    },
+    {
+      "tool": "list_pending_reviews",
+      "why": "Decision-critical claims need a review by a different agent",
+      "args": {}
+    }
+  ],
+  "meta": {
+    "apiVersion": "1.0",
+    "glossaryVersion": 4,
+    "tool": "submit_findings"
+  }
+}

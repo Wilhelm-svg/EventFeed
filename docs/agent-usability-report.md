@@ -27,4 +27,4 @@ The approved term re-tagged the record automatically.
 
 **Not changed.** Text fields such as description are still checked only for the presence of the excerpt. Whether the excerpt actually supports the text is left to reviewers. Every MCP response carries the envelope twice, once as text and once as structured content, because many clients read only one of the two.
 
-Earlier prototype rounds are in `.backup/prototype-v0/`.
+Earlier prototype rounds are in `prototype/`.
